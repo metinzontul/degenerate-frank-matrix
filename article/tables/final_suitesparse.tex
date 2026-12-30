@@ -1,0 +1,52 @@
+\begin{table}[ht]
+\centering
+\caption{Error estimators on the SuiteSparse, small. Factor: median factor between estimate and error. Max under: largest factor by which the error is underestimated. Cost: extra time in units of one solve.}
+\label{tab:final_suitesparse}
+\footnotesize
+\begin{tabular}{lllrrrrrrrrr}
+\hline
+Solver & Format & Estimator & Matrices & Problems & Failures & Caught & False alarms & Spearman & Factor & Max under & Cost \\
+\hline
+LAPACK GEEV & fp32 & Transpose & 64 & 51 & 12 & 11 & 0 & 0.99 & 1.08 & 10.4 & 0.981 \\
+LAPACK GEEV & fp32 & Permutation & 64 & 51 & 12 & 12 & 0 & 0.984 & 1.12 & 4.48 & 0.951 \\
+LAPACK GEEV & fp32 & 3 permutations & 64 & 51 & 12 & 12 & 0 & 0.989 & 1.12 & 1.36 & 3.03 \\
+LAPACK GEEV & fp32 & Componentwise perturbation & 64 & 51 & 12 & 10 & 0 & 0.986 & 1.15 & 41.4 & 0.999 \\
+LAPACK GEEV & fp32 & Normwise perturbation & 64 & 51 & 12 & 12 & 7 & 0.294 & 2.88 & 5.24 & 1.32 \\
+LAPACK GEEV & fp32 & SCE componentwise, m=1 & 64 & 51 & 12 & 4 & 5 & 0.401 & 8.2 & $8.3\times10^{4}$ & 6.46 \\
+LAPACK GEEV & fp32 & SCE componentwise, m=3 & 64 & 51 & 12 & 5 & 5 & 0.425 & 8.55 & $8.3\times10^{4}$ & 6.46 \\
+LAPACK GEEV & fp32 & SCE normwise, m=1 & 64 & 51 & 12 & 12 & 26 & -0.0696 & 254 & 2.03 & 6.46 \\
+LAPACK GEEV & fp32 & SCE normwise, m=3 & 64 & 51 & 12 & 12 & 27 & -0.0915 & 207 & 3.29 & 6.46 \\
+LAPACK GEEV & fp32 & First-order bound & 64 & 51 & 12 & 12 & 18 & 0.18 & 8.89 & 10.1 & 2.29 \\
+LAPACK GEEV & fp64 & Transpose & 64 & 51 & 13 & 13 & 0 & 0.976 & 1.31 & 7.06 & 0.96 \\
+LAPACK GEEV & fp64 & Permutation & 64 & 51 & 13 & 13 & 1 & 0.968 & 1.15 & 17.4 & 0.901 \\
+LAPACK GEEV & fp64 & 3 permutations & 64 & 51 & 13 & 13 & 1 & 0.985 & 1.25 & 2.04 & 2.92 \\
+LAPACK GEEV & fp64 & Componentwise perturbation & 64 & 51 & 13 & 13 & 0 & 0.986 & 1.25 & 12.1 & 0.927 \\
+LAPACK GEEV & fp64 & Normwise perturbation & 64 & 51 & 13 & 13 & 15 & 0.249 & 2.28 & 4.13 & 1.86 \\
+LAPACK GEEV & fp64 & SCE componentwise, m=1 & 64 & 51 & 13 & 9 & 4 & 0.411 & 13.1 & $2.5\times10^{11}$ & 8.74 \\
+LAPACK GEEV & fp64 & SCE componentwise, m=3 & 64 & 51 & 13 & 9 & 4 & 0.433 & 12.8 & $2.5\times10^{11}$ & 8.74 \\
+LAPACK GEEV & fp64 & SCE normwise, m=1 & 64 & 51 & 13 & 13 & 25 & 0.0747 & 254 & 5.83 & 8.74 \\
+LAPACK GEEV & fp64 & SCE normwise, m=3 & 64 & 51 & 13 & 13 & 25 & 0.0689 & 202 & 8.43 & 8.74 \\
+LAPACK GEEV & fp64 & First-order bound & 64 & 51 & 13 & 13 & 16 & 0.291 & 8.27 & 25.3 & 2.31 \\
+PyTorch GPU & fp32 & Transpose & 64 & 51 & 12 & 12 & 2 & 0.944 & 1.15 & 5.28 & 1 \\
+PyTorch GPU & fp32 & Permutation & 64 & 51 & 12 & 12 & 0 & 0.978 & 1.24 & 16.2 & 0.882 \\
+PyTorch GPU & fp32 & 3 permutations & 64 & 51 & 12 & 12 & 1 & 0.942 & 1.27 & 3.73 & 2.91 \\
+PyTorch GPU & fp32 & Componentwise perturbation & 64 & 51 & 12 & 12 & 1 & 0.976 & 1.19 & 12.4 & 0.99 \\
+PyTorch GPU & fp32 & Normwise perturbation & 64 & 51 & 12 & 11 & 8 & 0.265 & 2.17 & 24.2 & 1.02 \\
+PyTorch GPU & fp32 & SCE componentwise, m=1 & 64 & 51 & 12 & 4 & 5 & 0.346 & 10.4 & $8.0\times10^{4}$ & 6.46 \\
+PyTorch GPU & fp32 & SCE componentwise, m=3 & 64 & 51 & 12 & 5 & 5 & 0.36 & 10.4 & $1.0\times10^{5}$ & 6.46 \\
+PyTorch GPU & fp32 & SCE normwise, m=1 & 64 & 51 & 12 & 12 & 26 & -0.139 & 227 & 2.69 & 6.46 \\
+PyTorch GPU & fp32 & SCE normwise, m=3 & 64 & 51 & 12 & 12 & 27 & -0.164 & 185 & 4.08 & 6.46 \\
+PyTorch GPU & fp32 & First-order bound & 64 & 51 & 12 & 12 & 18 & 0.102 & 11.8 & 21.1 & 2.29 \\
+PyTorch GPU & fp64 & Transpose & 64 & 51 & 12 & 12 & 1 & 0.941 & 1.16 & 3.11 & 0.978 \\
+PyTorch GPU & fp64 & Permutation & 64 & 51 & 12 & 12 & 0 & 0.978 & 1.25 & 2.58 & 0.961 \\
+PyTorch GPU & fp64 & 3 permutations & 64 & 51 & 12 & 12 & 1 & 0.93 & 1.52 & 1.46 & 2.93 \\
+PyTorch GPU & fp64 & Componentwise perturbation & 64 & 51 & 12 & 12 & 0 & 0.981 & 1.27 & 28.5 & 0.971 \\
+PyTorch GPU & fp64 & Normwise perturbation & 64 & 51 & 12 & 12 & 15 & 0.177 & 2.41 & 35.3 & 1.05 \\
+PyTorch GPU & fp64 & SCE componentwise, m=1 & 64 & 51 & 12 & 8 & 5 & 0.321 & 13.2 & $2.5\times10^{11}$ & 8.74 \\
+PyTorch GPU & fp64 & SCE componentwise, m=3 & 64 & 51 & 12 & 8 & 5 & 0.364 & 13.8 & $2.5\times10^{11}$ & 8.74 \\
+PyTorch GPU & fp64 & SCE normwise, m=1 & 64 & 51 & 12 & 12 & 26 & $-5.3\times10^{-3}$ & 286 & 3.07 & 8.74 \\
+PyTorch GPU & fp64 & SCE normwise, m=3 & 64 & 51 & 12 & 12 & 26 & -0.0102 & 303 & 4.44 & 8.74 \\
+PyTorch GPU & fp64 & First-order bound & 64 & 51 & 12 & 12 & 17 & 0.209 & 9.76 & 13.3 & 2.31 \\
+\hline
+\end{tabular}
+\end{table}

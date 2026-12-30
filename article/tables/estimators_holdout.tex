@@ -1,0 +1,34 @@
+\begin{table}[ht]
+\centering
+\caption{Error estimators, Hold-out. Median: median absolute $\log_{10}$ ratio of estimate to error. Under: share of matrices with an estimate more than ten times too small. Cost: extra time relative to one solve.}
+\label{tab:estimators_holdout}
+\footnotesize
+\begin{tabular}{lllrrrrrrrr}
+\hline
+Solver & Format & Estimator & Matrices & Failures & Caught & False alarms & Spearman & Median & Under & Cost \\
+\hline
+LAPACK GEEV & fp32 & Transpose & 104 & 8 & 8 & 0 & 0.816 & 0.0866 & 0 & 0.973 \\
+LAPACK GEEV & fp32 & Random permutation & 104 & 8 & 8 & 0 & 0.827 & 0.0997 & 0 & 1.01 \\
+LAPACK GEEV & fp32 & Componentwise perturbation & 104 & 8 & 8 & 1 & 0.877 & 0.101 & 0 & 1.01 \\
+LAPACK GEEV & fp32 & Normwise perturbation & 104 & 8 & 8 & 9 & 0.082 & 0.635 & 0 & 0.969 \\
+LAPACK GEEV & fp32 & First-order bound & 104 & 8 & 8 & 66 & -0.0424 & 2.59 & 0.0673 & 1.45 \\
+LAPACK GEEV & fp32 & fp64 solution & 104 & 8 & 8 & 0 & 0.99 & $1.3\times10^{-3}$ & 0 & 0.664 \\
+LAPACK GEEV & fp64 & Transpose & 103 & 16 & 16 & 0 & 0.994 & 0.0179 & 0 & 0.978 \\
+LAPACK GEEV & fp64 & Random permutation & 103 & 16 & 16 & 0 & 0.989 & 0.0167 & 0 & 1.01 \\
+LAPACK GEEV & fp64 & Componentwise perturbation & 103 & 16 & 16 & 3 & 0.908 & 0.186 & $9.7\times10^{-3}$ & 1 \\
+LAPACK GEEV & fp64 & Normwise perturbation & 103 & 16 & 16 & 59 & 0.392 & 0.921 & 0 & 1.09 \\
+LAPACK GEEV & fp64 & First-order bound & 103 & 16 & 16 & 57 & 0.477 & 1.32 & 0.068 & 1.55 \\
+PyTorch GPU & fp32 & Transpose & 104 & 8 & 8 & 0 & 0.773 & 0.0863 & 0 & 0.996 \\
+PyTorch GPU & fp32 & Random permutation & 104 & 8 & 8 & 0 & 0.838 & 0.102 & 0 & 1.04 \\
+PyTorch GPU & fp32 & Componentwise perturbation & 104 & 8 & 8 & 0 & 0.812 & 0.102 & 0 & 1.03 \\
+PyTorch GPU & fp32 & Normwise perturbation & 104 & 8 & 8 & 9 & 0.165 & 0.594 & 0 & 1.02 \\
+PyTorch GPU & fp32 & First-order bound & 104 & 8 & 8 & 66 & -0.074 & 2.48 & 0.0673 & 2.3 \\
+PyTorch GPU & fp32 & fp64 solution & 104 & 8 & 8 & 0 & 0.991 & $1.2\times10^{-3}$ & 0 & 0.788 \\
+PyTorch GPU & fp64 & Transpose & 103 & 17 & 17 & 0 & 0.995 & 0.0148 & 0 & 0.993 \\
+PyTorch GPU & fp64 & Random permutation & 103 & 17 & 17 & 0 & 0.983 & 0.0127 & 0 & 1.02 \\
+PyTorch GPU & fp64 & Componentwise perturbation & 103 & 17 & 17 & 6 & 0.931 & 0.17 & 0.0194 & 0.998 \\
+PyTorch GPU & fp64 & Normwise perturbation & 103 & 17 & 16 & 58 & 0.406 & 0.825 & 0 & 1.22 \\
+PyTorch GPU & fp64 & First-order bound & 103 & 17 & 16 & 57 & 0.524 & 1.39 & 0.068 & 2.2 \\
+\hline
+\end{tabular}
+\end{table}

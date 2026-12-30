@@ -1,0 +1,10 @@
+2026-12-23 16:05:30,567 INFO 04_process | root=~/DFM config=config.json args={'quick': False, 'force': False, 'workers': 23}
+2026-12-23 16:05:30,567 INFO 04_process | config={"seed": 20261223, "dfm": {"x": [1.5, 2.0, 5.0], "n": [8, 12, 16, 20, 24, 32, 48], "f": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}, "frank_n": [8, 12, 16, 20, 24], "grcar_n": [16, 32, 64], "random": {"n": [16, 32], "cond": [1.0, 100.0, 10000.0, 1000000.0, 100000000.0], "seeds": 3}, "suitesparse": {"n_min": 20, "n_max": 200, "max_matrices": 120, "nsym_max": 0.999}, "formats": ["fp64", "fp32", "bf16", "fp16"], "emulation_n_max": 132, "reference": {"start_bits": 256, "max_bits": 2048, "tol": 1e-20}, "timing": {"n": [32, 64, 128, 256, 512, 1024], "repeats": 5, "x": 1.01, "f": 0.5}, "conjecture_samples": 5000, "fail_factor": 1000.0}
+2026-12-23 16:05:34,051 INFO 04_process | 5253 rows; references not usable: 0; solver failures: 19
+2026-12-23 16:05:36,206 WARNING 04_process | cupy_cuda and jax_gpu give bitwise identical fp32 results: they are one solver, not two independent ones
+2026-12-23 16:05:36,206 WARNING 04_process | cupy_cuda and torch_cuda give bitwise identical fp32 results: they are one solver, not two independent ones
+2026-12-23 16:05:36,206 WARNING 04_process | cupy_cuda and jax_gpu give bitwise identical fp64 results: they are one solver, not two independent ones
+2026-12-23 16:05:36,206 WARNING 04_process | cupy_cuda and torch_cuda give bitwise identical fp64 results: they are one solver, not two independent ones
+2026-12-23 16:05:36,206 WARNING 04_process | jax_gpu and torch_cuda give bitwise identical fp32 results: they are one solver, not two independent ones
+2026-12-23 16:05:36,206 WARNING 04_process | jax_gpu and torch_cuda give bitwise identical fp64 results: they are one solver, not two independent ones
+2026-12-23 16:05:36,268 INFO 04_process | Remark 3.15: 5000 samples, 0 violations beyond 1e-13

@@ -1,0 +1,65 @@
+Group,Matrix,n,Problem,$\max_i\kappa_i$,Reference
+Bai,bfwa62,62,electromagnetics problem,92.48986519801045,ok
+Bai,bwm200,200,chemical process simulation problem,5.149771329338961,ok
+Bai,ck104,104,2D/3D problem,17.52326453074345,ok
+Bai,lop163,163,statistical/mathematical problem,5373891.307108769,ok
+Bai,olm100,100,computational fluid dynamics problem,45.8363494418469,ok
+Bai,rdb200,200,computational fluid dynamics problem,inf,ok
+Bai,rdb200l,200,computational fluid dynamics problem,inf,ok
+Bai,rw136,136,statistical/mathematical problem,19702.820183134252,ok
+Bai,tols90,90,computational fluid dynamics problem,71.68757768492377,ok
+Bai,tub100,100,computational fluid dynamics problem,11.890318387336649,ok
+CPM,cz148,148,2D/3D problem,112.55414907433294,ok
+Grund,d_dyn,87,chemical process simulation problem,3201.221409693048,ok
+Grund,d_dyn1,87,chemical process simulation problem,1083255.3525473222,ok
+Grund,d_ss,53,chemical process simulation problem,1566.8243174122822,ok
+HB,arc130,130,materials problem,inf,ok
+HB,curtis54,54,2D/3D problem,inf,ok
+HB,fs_183_1,183,2D/3D problem sequence,inf,ok
+HB,fs_183_3,183,subsequent 2D/3D problem,inf,ok
+HB,fs_183_4,183,subsequent 2D/3D problem,inf,ok
+HB,fs_183_6,183,subsequent 2D/3D problem,inf,ok
+HB,gent113,113,statistical/mathematical problem,inf,ok
+HB,gre_115,115,directed weighted graph,29.088470546387462,ok
+HB,gre_185,185,directed weighted graph,15819.951593752035,ok
+HB,ibm32,32,directed graph,inf,ok
+HB,impcol_b,59,chemical process simulation problem,16.66026812768059,ok
+HB,impcol_c,137,chemical process simulation problem,inf,ok
+HB,lns_131,131,computational fluid dynamics problem,inf,ok
+HB,lnsp_131,131,computational fluid dynamics problem,inf,ok
+HB,mcca,180,2D/3D problem,13.346814320921485,ok
+HB,pores_1,30,computational fluid dynamics problem,4198.6208819987805,ok
+HB,steam3,80,computational fluid dynamics problem,2.8759578139066644,ok
+HB,west0067,67,chemical process simulation problem,8.942612013544696,ok
+HB,west0132,132,chemical process simulation problem,393591.5502597785,ok
+HB,west0156,156,chemical process simulation problem,14686433.22675806,ok
+HB,west0167,167,chemical process simulation problem,319719.1554566458,ok
+HB,will199,199,structural problem,inf,ok
+HB,will57,57,semiconductor device problem,inf,ok
+Hamrle,Hamrle1,32,circuit simulation problem,51.43185303166973,ok
+JGD_CAG,CAG_mat72,72,combinatorial problem,inf,ok
+JGD_Homology,n3c6-b1,105,combinatorial problem,inf,ok
+JGD_Margulies,cat_ears_2_1,85,combinatorial problem,inf,ok
+MathWorks,pivtol,102,statistical/mathematical problem,1.9757925236468241,ok
+Morandini,robot,120,robotics problem,298.12826821304725,ok
+Morandini,rotor1,100,structural problem,2209.510022087337,ok
+Pajek,GD01_c,33,directed multigraph,inf,ok
+Pajek,GD02_a,23,directed graph,inf,ok
+Pajek,GD02_b,80,directed graph,inf,ok
+Pajek,GD95_a,36,directed graph,inf,ok
+Pajek,GD95_b,73,directed graph,inf,ok
+Pajek,GD95_c,62,directed graph,inf,ok
+Pajek,GD96_b,111,directed graph,inf,ok
+Pajek,GD96_d,180,directed graph,inf,ok
+Pajek,GD98_a,38,directed graph,inf,ok
+Pajek,GD98_b,121,directed graph,inf,ok
+Pajek,GD99_c,105,directed graph,inf,ok
+Pajek,GlossGT,72,directed graph,inf,ok
+Pajek,Ragusa16,24,directed weighted graph,inf,ok
+Pajek,Ragusa18,23,directed weighted graph,inf,ok
+Pajek,football,35,directed weighted graph,inf,ok
+Rajat,rajat11,135,circuit simulation problem,1.248805380874236,ok
+Rajat,rajat14,180,circuit simulation problem,2.2561445775788846,ok
+Rommes,ww_36_pmec_36,66,eigenvalue/model reduction problem,11049.989259397893,ok
+vanHeukelum,cage5,37,directed weighted graph,4.577957112878708,ok
+vanHeukelum,cage6,93,directed weighted graph,2.755299169435287,ok

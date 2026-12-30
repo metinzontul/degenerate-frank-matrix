@@ -1,0 +1,48 @@
+\begin{table}[ht]
+\centering
+\caption{Number of matrices for which two solvers return bitwise identical eigenvalues.}
+\label{tab:backend_agreement}
+\footnotesize
+\begin{tabular}{lllrr}
+\hline
+Solver 1 & Solver 2 & Format & Matrices & Identical \\
+\hline
+CuPy GPU & Emulated QR & fp32 & 335 & 1 \\
+CuPy GPU & JAX GPU & fp32 & 354 & 354 \\
+CuPy GPU & LAPACK GEES & fp32 & 354 & 4 \\
+CuPy GPU & LAPACK GEEV & fp32 & 354 & 4 \\
+CuPy GPU & PyTorch CPU & fp32 & 354 & 8 \\
+CuPy GPU & PyTorch GPU & fp32 & 354 & 354 \\
+CuPy GPU & JAX GPU & fp64 & 354 & 354 \\
+CuPy GPU & LAPACK GEES & fp64 & 354 & 3 \\
+CuPy GPU & LAPACK GEEV & fp64 & 354 & 3 \\
+CuPy GPU & PyTorch CPU & fp64 & 354 & 4 \\
+CuPy GPU & PyTorch GPU & fp64 & 354 & 354 \\
+Emulated QR & JAX GPU & fp32 & 335 & 1 \\
+Emulated QR & LAPACK GEES & fp32 & 335 & 1 \\
+Emulated QR & LAPACK GEEV & fp32 & 335 & 1 \\
+Emulated QR & PyTorch CPU & fp32 & 335 & 1 \\
+Emulated QR & PyTorch GPU & fp32 & 335 & 1 \\
+JAX GPU & LAPACK GEES & fp32 & 354 & 4 \\
+JAX GPU & LAPACK GEEV & fp32 & 354 & 4 \\
+JAX GPU & PyTorch CPU & fp32 & 354 & 8 \\
+JAX GPU & PyTorch GPU & fp32 & 354 & 354 \\
+JAX GPU & LAPACK GEES & fp64 & 354 & 3 \\
+JAX GPU & LAPACK GEEV & fp64 & 354 & 3 \\
+JAX GPU & PyTorch CPU & fp64 & 354 & 4 \\
+JAX GPU & PyTorch GPU & fp64 & 354 & 354 \\
+LAPACK GEES & LAPACK GEEV & fp32 & 354 & 65 \\
+LAPACK GEES & PyTorch CPU & fp32 & 354 & 4 \\
+LAPACK GEES & PyTorch GPU & fp32 & 354 & 4 \\
+LAPACK GEES & LAPACK GEEV & fp64 & 354 & 73 \\
+LAPACK GEES & PyTorch CPU & fp64 & 354 & 3 \\
+LAPACK GEES & PyTorch GPU & fp64 & 354 & 3 \\
+LAPACK GEEV & PyTorch CPU & fp32 & 354 & 4 \\
+LAPACK GEEV & PyTorch GPU & fp32 & 354 & 4 \\
+LAPACK GEEV & PyTorch CPU & fp64 & 354 & 3 \\
+LAPACK GEEV & PyTorch GPU & fp64 & 354 & 3 \\
+PyTorch CPU & PyTorch GPU & fp32 & 354 & 8 \\
+PyTorch CPU & PyTorch GPU & fp64 & 354 & 4 \\
+\hline
+\end{tabular}
+\end{table}

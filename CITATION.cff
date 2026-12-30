@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Degenerate Frank Matrices and Eigenvalue Error Diagnostics: Code and Results"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+authors:
+  - family-names: "Gökbaş"
+    given-names: "Hasan"
+    affiliation: "Bitlis Eren University"
+  - family-names: "Zontul"
+    given-names: "Metin"
+    affiliation: "Sivas University of Science and Technology"
+  - family-names: "Kuloğlu"
+    given-names: "Bahar"
+    affiliation: "Sivas University of Science and Technology"
+  - family-names: "Karateke"
+    given-names: "Seda"
+    affiliation: "Istanbul Atlas University"
+  - family-names: "Yıldırım"
+    given-names: "Fazlı"
+    affiliation: "Yeditepe University"
+keywords:
+  - eigenvalues
+  - Frank matrix
+  - error estimation
+  - numerical linear algebra
+  - GPU computing

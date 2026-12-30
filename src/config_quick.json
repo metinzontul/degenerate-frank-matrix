@@ -1,0 +1,70 @@
+{
+  "seed": 20261223,
+  "dfm": {
+    "x": [2.0],
+    "n": [8, 12, 20],
+    "f": [0.0, 0.3, 0.5, 0.7, 0.9, 0.95]
+  },
+  "frank_n": [12],
+  "grcar_n": [16],
+  "random": {
+    "n": [16],
+    "cond": [1.0, 10000.0, 100000000.0],
+    "seeds": 2
+  },
+  "suitesparse": {
+    "n_min": 20,
+    "n_max": 120,
+    "max_matrices": 8,
+    "nsym_max": 0.999
+  },
+  "formats": ["fp64", "fp32", "bf16", "fp16"],
+  "emulation_n_max": 70,
+  "reference": {
+    "start_bits": 256,
+    "max_bits": 1024,
+    "tol": 1e-20
+  },
+  "timing": {
+    "n": [32, 64, 128],
+    "repeats": 3,
+    "x": 1.01,
+    "f": 0.5
+  },
+  "conjecture_samples": 200,
+  "fail_factor": 1000.0,
+  "holdout": {
+    "n_min": 201,
+    "n_max": 220,
+    "max_matrices": 2,
+    "nsym_max": 0.999
+  },
+  "estimators": {
+    "alarm_factor": 1000.0,
+    "repeats": 1,
+    "cost_n_min": 1,
+    "bootstrap": 200
+  },
+  "confirm": {
+    "n_min": 201,
+    "n_max": 260,
+    "max_matrices": 2,
+    "nsym_max": 0.999,
+    "per_problem": 2
+  },
+  "final": {
+    "permutations": 5,
+    "permutations_large": 3,
+    "large_n": 200,
+    "confirm_reference": {
+      "start_bits": 128,
+      "max_bits": 512,
+      "tol": 1e-20
+    },
+    "alarm_factor": 1000.0,
+    "fail_factor": 1000.0,
+    "taus": [0.02, 0.05, 0.1, 0.2, 0.3, 0.5],
+    "bootstrap": 100
+  },
+  "platoon": {"k0": 1.0, "b0": 0.5, "eps": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5], "N": [10, 25, 50, 75, 100, 125, 150, 175, 200], "permutations": 5}
+}

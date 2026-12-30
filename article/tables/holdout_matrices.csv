@@ -1,0 +1,113 @@
+Group,Matrix,n,Problem,Reference
+Bai,bfwa398,398,electromagnetics problem,ok
+Bai,ck400,400,2D/3D problem,ok
+Bai,mhda416,416,electromagnetics problem,ok
+Bai,odepa400,400,2D/3D problem,ok
+Bai,olm500,500,computational fluid dynamics problem,ok
+Bai,pde225,225,2D/3D problem,ok
+Bai,rbsa480,480,robotics problem,ok
+Bai,rbsb480,480,robotics problem,ok
+Bai,rdb450,450,computational fluid dynamics problem,ok
+Bai,rdb450l,450,computational fluid dynamics problem,ok
+Bai,rw496,496,statistical/mathematical problem,ok
+Bai,tols340,340,computational fluid dynamics problem,ok
+CPM,cz308,308,2D/3D problem,ok
+DRIVCAV,cavity01,317,computational fluid dynamics problem sequence,ok
+DRIVCAV,cavity02,317,subsequent computational fluid dynamics problem,ok
+DRIVCAV,cavity03,317,subsequent computational fluid dynamics problem,ok
+DRIVCAV,cavity04,317,subsequent computational fluid dynamics problem,ok
+FEMLAB,poisson2D,367,computational fluid dynamics problem,ok
+FEMLAB,problem1,415,2D/3D problem,symmetric
+FIDAP,ex1,216,computational fluid dynamics problem,symmetric
+HB,gre_216a,216,directed weighted graph,ok
+HB,gre_216b,216,directed weighted graph,ok
+HB,gre_343,343,directed weighted graph,ok
+HB,hor_131,434,directed weighted graph,ok
+HB,impcol_a,207,chemical process simulation problem,ok
+HB,impcol_d,425,chemical process simulation problem,ok
+HB,impcol_e,225,chemical process simulation problem,ok
+HB,mbeacxc,496,economic problem,ok
+HB,mbeaflw,496,economic problem,ok
+HB,mbeause,496,economic problem,ok
+HB,nnc261,261,2D/3D problem,ok
+HB,plskz362,362,2D/3D problem,ok
+HB,saylr1,238,computational fluid dynamics problem,ok
+HB,steam1,240,computational fluid dynamics problem,ok
+HB,str_0,363,optimization problem sequence,ok
+HB,str_200,363,subsequent optimization problem,ok
+HB,str_400,363,subsequent optimization problem,ok
+HB,str_600,363,subsequent optimization problem,ok
+HB,west0381,381,chemical process simulation problem,ok
+HB,west0479,479,chemical process simulation problem,ok
+HB,west0497,497,chemical process simulation problem,ok
+JGD_CAG,CAG_mat364,364,combinatorial problem,ok
+JGD_SPG,08blocks,300,combinatorial problem,ok
+MathWorks,Harvard500,500,directed graph,ok
+MathWorks,tomography,500,computer graphics/vision problem,symmetric
+Muite,Chebyshev1,261,structural problem,ok
+Newman,celegansneural,297,directed weighted graph,ok
+Pajek,GD00_a,352,directed graph,ok
+Pajek,GD01_a,311,directed weighted graph,ok
+Pajek,GD97_c,452,directed multigraph,ok
+Pajek,SmallW,396,directed multigraph,ok
+Rajat,rajat05,301,circuit simulation problem,ok
+Sandia,oscil_dcop_01,430,circuit simulation problem sequence,ok
+Sandia,oscil_dcop_02,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_03,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_04,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_05,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_06,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_07,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_08,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_09,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_10,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_11,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_12,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_13,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_14,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_15,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_16,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_17,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_18,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_19,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_20,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_21,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_22,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_23,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_24,430,subsequent circuit simulation problem,unresolved
+Sandia,oscil_dcop_25,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_26,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_27,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_28,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_29,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_30,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_31,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_32,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_33,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_34,430,subsequent circuit simulation problem,unresolved
+Sandia,oscil_dcop_35,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_36,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_37,430,subsequent circuit simulation problem,unresolved
+Sandia,oscil_dcop_38,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_39,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_40,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_41,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_42,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_43,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_44,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_45,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_46,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_47,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_48,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_49,430,subsequent circuit simulation problem,unresolved
+Sandia,oscil_dcop_50,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_51,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_52,430,subsequent circuit simulation problem,unresolved
+Sandia,oscil_dcop_53,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_54,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_55,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_56,430,subsequent circuit simulation problem,ok
+Sandia,oscil_dcop_57,430,subsequent circuit simulation problem,unresolved
+Sandia,oscil_trans_01,430,circuit simulation problem,ok
+TOKAMAK,utm300,300,electromagnetics problem,ok
+vanHeukelum,cage7,340,directed weighted graph,ok

@@ -1,0 +1,10 @@
+2026-12-24 13:52:53,638 INFO 14_example | project=DFM config=config.json args={'quick': False, 'force': False, 'workers': 23}
+2026-12-24 13:52:53,638 INFO 14_example | config={"seed": 20261223, "dfm": {"x": [1.5, 2.0, 5.0], "n": [8, 12, 16, 20, 24, 32, 48], "f": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}, "frank_n": [8, 12, 16, 20, 24], "grcar_n": [16, 32, 64], "random": {"n": [16, 32], "cond": [1.0, 100.0, 10000.0, 1000000.0, 100000000.0], "seeds": 3}, "suitesparse": {"n_min": 20, "n_max": 200, "max_matrices": 120, "nsym_max": 0.999}, "formats": ["fp64", "fp32", "bf16", "fp16"], "emulation_n_max": 132, "reference": {"start_bits": 256, "max_bits": 2048, "tol": 1e-20}, "timing": {"n": [32, 64, 128, 256, 512, 1024], "repeats": 5, "x": 1.01, "f": 0.5}, "conjecture_samples": 5000, "fail_factor": 1000.0, "holdout": {"n_min": 201, "n_max": 500, "max_matrices": 120, "nsym_max": 0.999}, "estimators": {"alarm_factor": 1000.0, "repeats": 3, "cost_n_min": 100, "bootstrap": 2000}, "confirm": {"n_min": 501, "n_max": 1000, "max_matrices": 100, "nsym_max": 0.999, "per_problem": 3}, "final": {"permutations": 20, "permutations_large": 10, "large_n": 500, "confirm_reference": {"start_bits": 128, "max_bits": 512, "tol": 1e-20}, "alarm_factor": 1000.0, "fail_factor": 1000.0, "taus": [0.02, 0.05, 0.1, 0.2, 0.3, 0.5], "bootstrap": 2000}}
+2026-12-24 13:52:53,670 INFO 14_example | example:
+     r format  exact_smallest            computed  nonreal  largest_error           gap
+0  0.0   fp64        0.531341  0.531341+0.000000j        0   1.396984e-09  1.309672e-10
+1  0.0   fp32        0.531341  0.531339+0.000000j        0   5.931390e-01  1.000000e+00
+2  0.5   fp64        0.504030  0.504030+0.000000j        0   1.567741e-10  4.871474e-10
+3  0.5   fp32        0.504030  0.504780+0.000000j        0   7.188896e-02  1.625977e-01
+4  0.9   fp64        0.480779  0.480779+0.000000j        0   2.051998e-06  1.374062e-05
+5  0.9   fp32        0.480779 -0.562000+1.353043j        6   2.731081e+01  2.194463e+01

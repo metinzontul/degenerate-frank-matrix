@@ -1,0 +1,57 @@
+\begin{table}[ht]
+\centering
+\caption{Transpose test: the distance between the computed spectra of $A$ and $A^T$ as an indicator of the true error (AUC undefined without both outcomes).}
+\label{tab:transpose_test}
+\footnotesize
+\begin{tabular}{lllrrrr}
+\hline
+Solver & Format & Family & Matrices & Fails & AUC & Spearman \\
+\hline
+CuPy GPU & fp32 & dfm & 252 & 110 & 1 & 0.957 \\
+CuPy GPU & fp32 & random & 24 & 3 & 0.921 & 0.918 \\
+CuPy GPU & fp32 & suitesparse & 64 & 13 & 1 & 0.992 \\
+CuPy GPU & fp64 & dfm & 252 & 110 & 1 & 0.953 \\
+CuPy GPU & fp64 & random & 24 & 12 & 1 & 0.991 \\
+CuPy GPU & fp64 & suitesparse & 64 & 13 & 1 & 0.991 \\
+Emulated QR & bf16 & dfm & 252 & 0 & -- & 0.873 \\
+Emulated QR & bf16 & random & 24 & 0 & -- & 0.694 \\
+Emulated QR & bf16 & suitesparse & 45 & 0 & -- & 0.922 \\
+Emulated QR & fp16 & dfm & 238 & 0 & -- & 0.93 \\
+Emulated QR & fp16 & random & 18 & 0 & -- & 0.591 \\
+Emulated QR & fp16 & suitesparse & 34 & 0 & -- & 0.974 \\
+Emulated QR & fp32 & dfm & 252 & 85 & 1 & 0.966 \\
+Emulated QR & fp32 & random & 24 & 6 & 0.991 & 0.949 \\
+Emulated QR & fp32 & suitesparse & 44 & 14 & 1 & 0.99 \\
+JAX GPU & fp32 & dfm & 252 & 110 & 1 & 0.957 \\
+JAX GPU & fp32 & random & 24 & 3 & 0.921 & 0.918 \\
+JAX GPU & fp32 & suitesparse & 64 & 13 & 1 & 0.992 \\
+JAX GPU & fp64 & dfm & 252 & 110 & 1 & 0.953 \\
+JAX GPU & fp64 & random & 24 & 12 & 1 & 0.991 \\
+JAX GPU & fp64 & suitesparse & 64 & 13 & 1 & 0.991 \\
+LAPACK GEES & fp32 & dfm & 252 & 103 & 0.999 & 0.949 \\
+LAPACK GEES & fp32 & random & 24 & 4 & 0.988 & 0.936 \\
+LAPACK GEES & fp32 & suitesparse & 64 & 14 & 0.997 & 0.987 \\
+LAPACK GEES & fp64 & dfm & 252 & 103 & 0.999 & 0.95 \\
+LAPACK GEES & fp64 & random & 24 & 12 & 1 & 0.989 \\
+LAPACK GEES & fp64 & suitesparse & 64 & 17 & 1 & 0.98 \\
+LAPACK GEEV & fp32 & dfm & 252 & 111 & 1 & 0.955 \\
+LAPACK GEEV & fp32 & random & 24 & 2 & 0.886 & 0.874 \\
+LAPACK GEEV & fp32 & suitesparse & 64 & 12 & 0.997 & 0.991 \\
+LAPACK GEEV & fp64 & dfm & 252 & 108 & 1 & 0.952 \\
+LAPACK GEEV & fp64 & random & 24 & 12 & 1 & 0.97 \\
+LAPACK GEEV & fp64 & suitesparse & 64 & 13 & 1 & 0.983 \\
+PyTorch CPU & fp32 & dfm & 252 & 109 & 1 & 0.959 \\
+PyTorch CPU & fp32 & random & 24 & 2 & 1 & 0.887 \\
+PyTorch CPU & fp32 & suitesparse & 64 & 12 & 1 & 0.991 \\
+PyTorch CPU & fp64 & dfm & 252 & 109 & 0.999 & 0.95 \\
+PyTorch CPU & fp64 & random & 24 & 13 & 1 & 0.993 \\
+PyTorch CPU & fp64 & suitesparse & 64 & 13 & 1 & 0.99 \\
+PyTorch GPU & fp32 & dfm & 252 & 110 & 1 & 0.957 \\
+PyTorch GPU & fp32 & random & 24 & 3 & 0.921 & 0.918 \\
+PyTorch GPU & fp32 & suitesparse & 64 & 13 & 1 & 0.992 \\
+PyTorch GPU & fp64 & dfm & 252 & 110 & 1 & 0.953 \\
+PyTorch GPU & fp64 & random & 24 & 12 & 1 & 0.991 \\
+PyTorch GPU & fp64 & suitesparse & 64 & 13 & 1 & 0.991 \\
+\hline
+\end{tabular}
+\end{table}

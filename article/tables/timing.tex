@@ -1,0 +1,25 @@
+\begin{table}[ht]
+\centering
+\caption{Median time in milliseconds for all eigenvalues, including data transfer.}
+\label{tab:timing}
+\footnotesize
+\begin{tabular}{llrrrrrr}
+\hline
+Solver & Format & $n=32$ & $n=64$ & $n=128$ & $n=256$ & $n=512$ & $n=1024$ \\
+\hline
+CuPy GPU & fp32 & 4.6 & 8.81 & 27.7 & 58.7 & 151 & 437 \\
+CuPy GPU & fp64 & 6.64 & 15.4 & 59.3 & 177 & 610 & $2.3\times10^{3}$ \\
+JAX GPU & fp32 & 6.19 & 6.69 & 22.3 & 60.3 & 155 & 445 \\
+JAX GPU & fp64 & 7.35 & 15.8 & 61.4 & 179 & 613 & $2.3\times10^{3}$ \\
+LAPACK GEES & fp32 & 0.156 & 0.52 & 3.78 & 43.3 & 76.4 & 438 \\
+LAPACK GEES & fp64 & 0.191 & 0.732 & 7.3 & 45.5 & 123 & 394 \\
+LAPACK GEEV & fp32 & 0.101 & 0.391 & 3 & 35.6 & 119 & $1.5\times10^{3}$ \\
+LAPACK GEEV & fp64 & 0.14 & 0.505 & 4.62 & 39.5 & 234 & $2.3\times10^{3}$ \\
+Sturm bisection & fp64 & 6.65 & 13.2 & 26.1 & 56 & 133 & 317 \\
+PyTorch CPU & fp32 & 0.127 & 0.43 & 2.57 & 20.2 & 85.6 & $1.1\times10^{3}$ \\
+PyTorch CPU & fp64 & 0.161 & 0.484 & 5.57 & 110 & 302 & $1.7\times10^{3}$ \\
+PyTorch GPU & fp32 & 4.74 & 8.98 & 20.2 & 60.7 & 153 & 440 \\
+PyTorch GPU & fp64 & 6.75 & 15.5 & 54.1 & 180 & 612 & $2.6\times10^{3}$ \\
+\hline
+\end{tabular}
+\end{table}

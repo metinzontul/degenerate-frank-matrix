@@ -1,0 +1,72 @@
+\begin{table}[ht]
+\centering
+\caption{Prediction of the error on real matrices from $\max_i\kappa_i$: absolute $\log_{10}$ ratio of predicted to observed error (smaller is better).}
+\label{tab:calibration}
+\footnotesize
+\begin{tabular}{lllrrrr}
+\hline
+Solver & Format & Rule & Slope & Matrices & Median & 90\\% \\
+\hline
+CuPy GPU & fp32 & DFM & 0.466 & 31 & 0.964 & 3.99 \\
+CuPy GPU & fp32 & Random & 0.409 & 31 & 0.899 & 3.95 \\
+CuPy GPU & fp32 & kappa u bound & 1 & 31 & 1 & 6.82 \\
+CuPy GPU & fp32 & constant u & 0 & 31 & 1.1 & 2.77 \\
+CuPy GPU & fp64 & DFM & 0.683 & 31 & 1.03 & 5 \\
+CuPy GPU & fp64 & Random & 0.671 & 31 & 0.794 & 5.26 \\
+CuPy GPU & fp64 & kappa u bound & 1 & 31 & 1.08 & 6.84 \\
+CuPy GPU & fp64 & constant u & 0 & 31 & 1.15 & 2.32 \\
+Emulated QR & bf16 & DFM & 0.205 & 21 & 0.639 & 1.11 \\
+Emulated QR & bf16 & Random & -0.238 & 21 & 0.515 & 0.87 \\
+Emulated QR & bf16 & kappa u bound & 1 & 21 & 1.06 & 4.45 \\
+Emulated QR & bf16 & constant u & 0 & 21 & 0.795 & 1.24 \\
+Emulated QR & fp16 & DFM & 0.0792 & 17 & 0.548 & 0.888 \\
+Emulated QR & fp16 & Random & -0.157 & 17 & 0.322 & 0.644 \\
+Emulated QR & fp16 & kappa u bound & 1 & 17 & 0.655 & 4.16 \\
+Emulated QR & fp16 & constant u & 0 & 17 & 0.701 & 1.23 \\
+Emulated QR & fp32 & DFM & 0.405 & 21 & 0.401 & 1.32 \\
+Emulated QR & fp32 & Random & 0.422 & 21 & 0.443 & 1.99 \\
+Emulated QR & fp32 & kappa u bound & 1 & 21 & 0.642 & 3.94 \\
+Emulated QR & fp32 & constant u & 0 & 21 & 0.94 & 1.61 \\
+JAX GPU & fp32 & DFM & 0.466 & 31 & 0.964 & 3.99 \\
+JAX GPU & fp32 & Random & 0.409 & 31 & 0.899 & 3.95 \\
+JAX GPU & fp32 & kappa u bound & 1 & 31 & 1 & 6.82 \\
+JAX GPU & fp32 & constant u & 0 & 31 & 1.1 & 2.77 \\
+JAX GPU & fp64 & DFM & 0.683 & 31 & 1.03 & 5 \\
+JAX GPU & fp64 & Random & 0.671 & 31 & 0.794 & 5.26 \\
+JAX GPU & fp64 & kappa u bound & 1 & 31 & 1.08 & 6.84 \\
+JAX GPU & fp64 & constant u & 0 & 31 & 1.15 & 2.32 \\
+LAPACK GEES & fp32 & DFM & 0.431 & 31 & 0.544 & 1.68 \\
+LAPACK GEES & fp32 & Random & 0.414 & 31 & 0.534 & 1.55 \\
+LAPACK GEES & fp32 & kappa u bound & 1 & 31 & 0.986 & 3.53 \\
+LAPACK GEES & fp32 & constant u & 0 & 31 & 1.21 & 2.5 \\
+LAPACK GEES & fp64 & DFM & 0.677 & 31 & 0.717 & 1.74 \\
+LAPACK GEES & fp64 & Random & 0.713 & 31 & 0.815 & 2.2 \\
+LAPACK GEES & fp64 & kappa u bound & 1 & 31 & 1.05 & 2.92 \\
+LAPACK GEES & fp64 & constant u & 0 & 31 & 1.43 & 2.91 \\
+LAPACK GEEV & fp32 & DFM & 0.445 & 31 & 0.781 & 3.83 \\
+LAPACK GEEV & fp32 & Random & 0.386 & 31 & 0.559 & 3.84 \\
+LAPACK GEEV & fp32 & kappa u bound & 1 & 31 & 0.912 & 6.69 \\
+LAPACK GEEV & fp32 & constant u & 0 & 31 & 1.07 & 2.63 \\
+LAPACK GEEV & fp64 & DFM & 0.675 & 31 & 0.893 & 4.89 \\
+LAPACK GEEV & fp64 & Random & 0.699 & 31 & 0.835 & 5.31 \\
+LAPACK GEEV & fp64 & kappa u bound & 1 & 31 & 1.09 & 6.64 \\
+LAPACK GEEV & fp64 & constant u & 0 & 31 & 1.13 & 2.82 \\
+PyTorch CPU & fp32 & DFM & 0.425 & 31 & 0.965 & 3.51 \\
+PyTorch CPU & fp32 & Random & 0.406 & 31 & 0.763 & 3.72 \\
+PyTorch CPU & fp32 & kappa u bound & 1 & 31 & 1.09 & 6.54 \\
+PyTorch CPU & fp32 & constant u & 0 & 31 & 1.05 & 2.37 \\
+PyTorch CPU & fp64 & DFM & 0.697 & 31 & 0.876 & 4.69 \\
+PyTorch CPU & fp64 & Random & 0.694 & 31 & 0.796 & 5.07 \\
+PyTorch CPU & fp64 & kappa u bound & 1 & 31 & 1.13 & 6.47 \\
+PyTorch CPU & fp64 & constant u & 0 & 31 & 1.35 & 2.4 \\
+PyTorch GPU & fp32 & DFM & 0.466 & 31 & 0.964 & 3.99 \\
+PyTorch GPU & fp32 & Random & 0.409 & 31 & 0.899 & 3.95 \\
+PyTorch GPU & fp32 & kappa u bound & 1 & 31 & 1 & 6.82 \\
+PyTorch GPU & fp32 & constant u & 0 & 31 & 1.1 & 2.77 \\
+PyTorch GPU & fp64 & DFM & 0.683 & 31 & 1.03 & 5 \\
+PyTorch GPU & fp64 & Random & 0.671 & 31 & 0.794 & 5.26 \\
+PyTorch GPU & fp64 & kappa u bound & 1 & 31 & 1.08 & 6.84 \\
+PyTorch GPU & fp64 & constant u & 0 & 31 & 1.15 & 2.32 \\
+\hline
+\end{tabular}
+\end{table}

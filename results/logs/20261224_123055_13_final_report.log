@@ -1,0 +1,124 @@
+2026-12-24 12:30:55,834 INFO 13_final_report | project=DFM config=config.json args={'quick': False, 'force': False, 'workers': 23}
+2026-12-24 12:30:55,834 INFO 13_final_report | config={"seed": 20261223, "dfm": {"x": [1.5, 2.0, 5.0], "n": [8, 12, 16, 20, 24, 32, 48], "f": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}, "frank_n": [8, 12, 16, 20, 24], "grcar_n": [16, 32, 64], "random": {"n": [16, 32], "cond": [1.0, 100.0, 10000.0, 1000000.0, 100000000.0], "seeds": 3}, "suitesparse": {"n_min": 20, "n_max": 200, "max_matrices": 120, "nsym_max": 0.999}, "formats": ["fp64", "fp32", "bf16", "fp16"], "emulation_n_max": 132, "reference": {"start_bits": 256, "max_bits": 2048, "tol": 1e-20}, "timing": {"n": [32, 64, 128, 256, 512, 1024], "repeats": 5, "x": 1.01, "f": 0.5}, "conjecture_samples": 5000, "fail_factor": 1000.0, "holdout": {"n_min": 201, "n_max": 500, "max_matrices": 120, "nsym_max": 0.999}, "estimators": {"alarm_factor": 1000.0, "repeats": 3, "cost_n_min": 100, "bootstrap": 2000}, "confirm": {"n_min": 501, "n_max": 1000, "max_matrices": 100, "nsym_max": 0.999, "per_problem": 3}, "final": {"permutations": 20, "permutations_large": 10, "large_n": 500, "confirm_reference": {"start_bits": 128, "max_bits": 512, "tol": 1e-20}, "alarm_factor": 1000.0, "fail_factor": 1000.0, "taus": [0.02, 0.05, 0.1, 0.2, 0.3, 0.5], "bootstrap": 2000}}
+2026-12-24 13:41:05,537 INFO 13_final_report | unresolved references:
+set      fmt 
+confirm  fp64    4
+holdout  fp32    5
+         fp64    6
+2026-12-24 13:41:05,539 INFO 13_final_report | Theorem 4.1 violated in 0 of 1878 cases
+2026-12-24 13:41:12,442 INFO 13_final_report | summary, real matrices:
+        set      solver   fmt estimator  matrices  problems  failures  caught  false_alarms    auc  spearman  median_factor  factor_low  factor_high     max_under      max_over  extra_cost
+0   confirm  scipy_geev  fp64         T        52        33         2       2             0  1.000     0.965          1.274       1.058        1.371  3.968000e+00  3.787560e+02       1.010
+1   confirm  scipy_geev  fp64      perm        52        33         2       2             0  1.000     0.978          1.209       1.104        1.465  2.628000e+00  1.435620e+02       1.002
+2   confirm  scipy_geev  fp64     perm3        52        33         2       2             1  1.000     0.983          1.453       1.206        1.651  1.645000e+00  1.930170e+02       3.032
+3   confirm  scipy_geev  fp64     pcomp        52        33         2       2             0  1.000     0.968          1.231       1.099        1.380  3.262000e+00  3.845000e+00       0.999
+4   confirm  scipy_geev  fp64     pnorm        52        33         2       2            10  1.000     0.040          1.664       1.345        6.309  3.815000e+00  1.650440e+04       1.051
+5   confirm  scipy_geev  fp64   sce_cr1        52        33         2       1             0  1.000     0.346         22.440       8.302       82.514  6.519511e+10  1.000000e+00       1.803
+6   confirm  scipy_geev  fp64   sce_cr3        52        33         2       1             0  0.990     0.250         25.375      10.407       92.942  1.195525e+11  1.000000e+00       1.803
+7   confirm  scipy_geev  fp64   sce_nb1        52        33         2       2            29  0.985    -0.351         64.088       6.518    54297.394  6.958000e+00  1.801440e+16       1.803
+8   confirm  scipy_geev  fp64   sce_nb3        52        33         2       2            28  0.985    -0.365         58.770       7.064    46655.195  7.773000e+00  1.801440e+16       1.803
+9   confirm  scipy_geev  fp64     bound        52        33         2       2            20  0.980    -0.161         42.285       5.221      786.892  8.585300e+01  1.644505e+16       1.548
+10  confirm  torch_cuda  fp64         T        52        33         2       2             0  1.000     0.952          1.215       1.103        1.355  5.826000e+00  1.025541e+03       0.998
+11  confirm  torch_cuda  fp64      perm        52        33         2       2             0  1.000     0.978          1.128       1.042        1.223  1.579000e+00  4.136830e+02       1.004
+12  confirm  torch_cuda  fp64     perm3        52        33         2       2             1  1.000     0.972          1.212       1.070        1.469  1.210000e+00  5.741740e+02       2.997
+13  confirm  torch_cuda  fp64     pcomp        52        33         2       2             0  1.000     0.925          1.242       1.095        1.357  2.007900e+01  2.444000e+00       1.003
+14  confirm  torch_cuda  fp64     pnorm        52        33         2       2            10  1.000     0.040          1.815       1.316        4.553  3.420000e+00  1.650440e+04       1.062
+15  confirm  torch_cuda  fp64   sce_cr1        52        33         2       1             0  1.000     0.287         31.374       8.670       95.967  2.444599e+10  1.000000e+00       1.803
+16  confirm  torch_cuda  fp64   sce_cr3        52        33         2       1             0  0.990     0.220         33.803       7.810      105.690  4.482821e+10  1.000000e+00       1.803
+17  confirm  torch_cuda  fp64   sce_nb1        52        33         2       2            29  0.985    -0.388         53.700       4.360    43169.729  4.037000e+00  1.801440e+16       1.803
+18  confirm  torch_cuda  fp64   sce_nb3        52        33         2       2            28  0.985    -0.404         64.197       4.865    42494.096  5.169000e+00  1.801440e+16       1.803
+19  confirm  torch_cuda  fp64     bound        52        33         2       2            20  0.980    -0.205         30.399      11.601      701.111  8.491300e+01  1.644505e+16       1.548
+60  holdout  scipy_geev  fp32         T       104        42         8       8             0  1.000     0.836          1.207       1.077        1.266  3.270000e+00  4.714000e+00       0.986
+61  holdout  scipy_geev  fp32      perm       104        42         8       8             0  1.000     0.852          1.220       1.078        1.307  3.539000e+00  2.707000e+00       1.013
+62  holdout  scipy_geev  fp32     perm3       104        42         8       8             0  1.000     0.873          1.237       1.122        1.272  1.497000e+00  3.307000e+00       3.073
+63  holdout  scipy_geev  fp32     pcomp       104        42         8       8             0  1.000     0.854          1.241       1.157        1.312  3.022000e+00  2.802000e+00       0.998
+64  holdout  scipy_geev  fp32     pnorm       104        42         8       8             6  0.977     0.303          1.719       1.261        2.215  2.381000e+00  4.208141e+05       1.455
+65  holdout  scipy_geev  fp32   sce_cr1       104        42         8       2             5  0.783     0.272         14.379      12.946       59.329  3.077922e+05  3.355443e+07       2.130
+66  holdout  scipy_geev  fp32   sce_cr3       104        42         8       2             5  0.813     0.315         14.379      14.379       68.539  3.077922e+05  3.355443e+07       2.130
+67  holdout  scipy_geev  fp32   sce_nb1       104        42         8       8            75  0.900    -0.149       9293.181      23.648    14410.609  2.311000e+00  3.355443e+07       2.130
+68  holdout  scipy_geev  fp32   sce_nb3       104        42         8       8            74  0.908    -0.166       9058.887      19.566    12111.828  3.364000e+00  3.355443e+07       2.130
+69  holdout  scipy_geev  fp32     bound       104        42         8       8            66  0.926    -0.041        386.165      10.413      436.212  5.536600e+01  3.355443e+07       1.442
+70  holdout  scipy_geev  fp64         T       103        42        16      16             0  1.000     0.995          1.040       1.030        1.269  1.705000e+00  2.949000e+00       0.974
+71  holdout  scipy_geev  fp64      perm       103        42        16      16             1  0.999     0.993          1.043       1.005        1.306  2.033000e+00  6.575000e+00       1.001
+72  holdout  scipy_geev  fp64     perm3       103        42        16      16             1  0.999     0.991          1.111       1.010        1.577  1.349000e+00  6.575000e+00       3.004
+73  holdout  scipy_geev  fp64     pcomp       103        42        16      16             2  1.000     0.930          1.590       1.242        1.726  8.860000e+00  7.453000e+00       1.000
+74  holdout  scipy_geev  fp64     pnorm       103        42        16      16            21  0.922     0.475          1.807       1.505        3.400  2.207000e+00  5.304677e+13       1.764
+75  holdout  scipy_geev  fp64   sce_cr1       103        42        16       4             4  0.582     0.070        209.403      28.173      269.287  1.623007e+08  1.801440e+16       2.485
+76  holdout  scipy_geev  fp64   sce_cr3       103        42        16       4             4  0.652     0.030        209.403      28.279      292.868  1.623007e+08  1.801440e+16       2.485
+77  holdout  scipy_geev  fp64   sce_nb1       103        42        16      16            68  0.896     0.373        918.790      30.657     1790.228  5.358000e+00  1.801440e+16       2.485
+78  holdout  scipy_geev  fp64   sce_nb3       103        42        16      16            67  0.901     0.339        753.794      24.570     1643.790  7.800000e+00  1.801440e+16       2.485
+79  holdout  scipy_geev  fp64     bound       103        42        16      16            57  0.917     0.477         20.654       6.903       59.502  6.635400e+01  1.801440e+16       1.487
+80  holdout  torch_cuda  fp32         T       104        42         8       8             0  1.000     0.777          1.195       1.048        1.295  4.430000e+00  5.595000e+00       0.977
+81  holdout  torch_cuda  fp32      perm       104        42         8       8             0  1.000     0.822          1.283       1.143        1.363  3.718000e+00  4.319000e+00       1.025
+82  holdout  torch_cuda  fp32     perm3       104        42         8       8             0  1.000     0.868          1.214       1.155        1.312  1.419000e+00  5.977000e+00       3.066
+83  holdout  torch_cuda  fp32     pcomp       104        42         8       8             0  1.000     0.841          1.359       1.196        1.465  6.565000e+00  2.332000e+00       0.997
+84  holdout  torch_cuda  fp32     pnorm       104        42         8       8             6  0.977     0.340          1.495       1.324        1.879  3.860000e+00  4.208132e+05       1.251
+85  holdout  torch_cuda  fp32   sce_cr1       104        42         8       2             5  0.783     0.176         18.571      16.191       70.729  3.236102e+05  3.355443e+07       2.130
+86  holdout  torch_cuda  fp32   sce_cr3       104        42         8       2             5  0.813     0.202         18.571      18.571       73.174  3.236102e+05  3.355443e+07       2.130
+87  holdout  torch_cuda  fp32   sce_nb1       104        42         8       8            75  0.900    -0.188       6895.835      20.511    12315.035  3.781000e+00  3.355443e+07       2.130
+88  holdout  torch_cuda  fp32   sce_nb3       104        42         8       8            74  0.908    -0.203       7470.596      19.592    10319.094  5.504000e+00  3.355443e+07       2.130
+89  holdout  torch_cuda  fp32     bound       104        42         8       8            66  0.926    -0.073        298.993       8.357      442.949  7.676200e+01  3.355443e+07       1.442
+90  holdout  torch_cuda  fp64         T       103        42        17      17             0  1.000     0.995          1.035       1.022        1.317  3.943000e+00  6.849000e+00       0.999
+91  holdout  torch_cuda  fp64      perm       103        42        17      16             0  1.000     0.980          1.038       1.004        1.281  3.149000e+00  7.486000e+00       1.026
+92  holdout  torch_cuda  fp64     perm3       103        42        17      17             0  1.000     0.979          1.042       1.004        1.611  1.937000e+00  7.486000e+00       3.072
+93  holdout  torch_cuda  fp64     pcomp       103        42        17      17             3  0.999     0.937          1.420       1.160        1.593  9.629000e+00  5.198000e+00       1.011
+94  holdout  torch_cuda  fp64     pnorm       103        42        17      16            20  0.902     0.447          1.822       1.420        4.216  7.371000e+00  5.304677e+13       1.399
+95  holdout  torch_cuda  fp64   sce_cr1       103        42        17       4             4  0.587     0.087        241.832      23.891      326.893  4.192399e+08  1.801440e+16       2.485
+96  holdout  torch_cuda  fp64   sce_cr3       103        42        17       4             4  0.637     0.028        241.832      29.786      353.045  4.192399e+08  1.801440e+16       2.485
+97  holdout  torch_cuda  fp64   sce_nb1       103        42        17      17            67  0.834     0.379        882.522      28.005     1665.302  5.157000e+00  1.801440e+16       2.485
+98  holdout  torch_cuda  fp64   sce_nb3       103        42        17      17            66  0.834     0.366        614.416      23.624     1643.790  7.508000e+00  1.801440e+16       2.485
+99  holdout  torch_cuda  fp64     bound       103        42        17      16            57  0.867     0.524         24.609       6.808       52.790  5.646300e+01  1.801440e+16       1.487
+2026-12-24 13:41:12,462 INFO 13_final_report | sign decisions:
+                            matrices  wrong  wrong_not_flagged  correct_flagged
+set         fmt  estimator                                                     
+confirm     fp64 T               202      0                  0                2
+                 perm            202      0                  0                2
+dfm         fp32 T               976    151                 33              180
+                 perm            976    151                 31              190
+            fp64 T               976     41                  5               57
+                 perm            976     41                  2               78
+holdout     fp32 T               402      0                  0                8
+                 perm            402      0                  0                8
+            fp64 T               398      0                  0                0
+                 perm            398      0                  0                0
+random      fp32 T                96      0                  0                4
+                 perm             96      0                  0                8
+            fp64 T                96      0                  0                0
+                 perm             96      0                  0                0
+suitesparse fp32 T               244      5                  0               10
+                 perm            244      5                  0               11
+            fp64 T               244      0                  0                0
+                 perm            244      0                  0                0
+2026-12-24 13:41:12,465 INFO 13_final_report | table final_confirm (20 rows)
+2026-12-24 13:41:12,468 INFO 13_final_report | table final_holdout (40 rows)
+2026-12-24 13:41:12,470 INFO 13_final_report | table final_suitesparse (40 rows)
+2026-12-24 13:41:12,472 INFO 13_final_report | table final_dfm (40 rows)
+2026-12-24 13:41:12,475 INFO 13_final_report | table final_random (40 rows)
+2026-12-24 13:41:12,477 INFO 13_final_report | table final_signs (18 rows)
+2026-12-24 13:41:12,495 INFO 13_final_report | model test:
+   Eigenvalues Format                Second solve  Matrices  Correlation  $\tau=0.02$  $\tau=0.05$  $\tau=0.1$  $\tau=0.2$  $\tau=0.3$  $\tau=0.5$
+0      nonreal   fp32             One permutation      41.0       0.1215       0.0007       0.0022      0.0069      0.0239      0.0497      0.1235
+1      nonreal   fp32            Two permutations      41.0          NaN       0.0000       0.0000      0.0002      0.0015      0.0058      0.0286
+2      nonreal   fp32          Three permutations      41.0          NaN       0.0000       0.0000      0.0000      0.0002      0.0011      0.0094
+3      nonreal   fp32                   Transpose      41.0       0.1979       0.0012       0.0031      0.0075      0.0455      0.0635      0.1392
+4      nonreal   fp32  Componentwise perturbation      41.0       0.2231       0.0002       0.0021      0.0090      0.0255      0.0523      0.1534
+5      nonreal   fp64             One permutation      66.0       0.0174       0.0008       0.0030      0.0081      0.0237      0.0451      0.1052
+6      nonreal   fp64            Two permutations      66.0          NaN       0.0000       0.0002      0.0010      0.0032      0.0082      0.0249
+7      nonreal   fp64          Three permutations      66.0          NaN       0.0000       0.0000      0.0003      0.0011      0.0037      0.0110
+8      nonreal   fp64                   Transpose      66.0       0.0458       0.0008       0.0017      0.0186      0.0358      0.0635      0.1125
+9      nonreal   fp64  Componentwise perturbation      66.0       0.1194       0.0013       0.0117      0.0137      0.0233      0.0585      0.1420
+10        real   fp32             One permutation     215.0       0.0047       0.0077       0.0145      0.0273      0.0542      0.0813      0.1397
+11        real   fp32            Two permutations     215.0          NaN       0.0001       0.0003      0.0010      0.0041      0.0091      0.0262
+12        real   fp32          Three permutations     215.0          NaN       0.0000       0.0000      0.0001      0.0004      0.0014      0.0063
+13        real   fp32                   Transpose     215.0       0.0558       0.0126       0.0222      0.0374      0.0680      0.1018      0.1756
+14        real   fp32  Componentwise perturbation     215.0       0.2273       0.0079       0.0150      0.0384      0.0628      0.1075      0.2060
+15        real   fp64             One permutation     323.0       0.0167       0.0100       0.0160      0.0276      0.0534      0.0801      0.1373
+16        real   fp64            Two permutations     323.0          NaN       0.0002       0.0004      0.0011      0.0043      0.0095      0.0273
+17        real   fp64          Three permutations     323.0          NaN       0.0000       0.0000      0.0001      0.0005      0.0016      0.0073
+18        real   fp64                   Transpose     323.0       0.0173       0.0121       0.0179      0.0303      0.0528      0.0797      0.1333
+19        real   fp64  Componentwise perturbation     323.0       0.1341       0.0186       0.0293      0.0511      0.0933      0.1375      0.2175
+20        real                   Model, one solve       NaN       0.0000       0.0064       0.0159      0.0319      0.0641      0.0969      0.1652
+21     nonreal                   Model, one solve       NaN       0.0000       0.0001       0.0006      0.0025      0.0101      0.0230      0.0659
+2026-12-24 13:41:12,497 INFO 13_final_report | table final_model (22 rows)
+2026-12-24 13:41:13,375 INFO 13_final_report | figure fig9_model_test
+2026-12-24 13:41:14,441 INFO 13_final_report | figure fig10_confirmation

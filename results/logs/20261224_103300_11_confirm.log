@@ -1,0 +1,64 @@
+2026-12-24 10:33:00,633 INFO 11_confirm | project=DFM config=config.json args={'quick': False, 'force': False, 'workers': 23, 'offline': False, 'select_only': False}
+2026-12-24 10:33:00,634 INFO 11_confirm | config={"seed": 20261223, "dfm": {"x": [1.5, 2.0, 5.0], "n": [8, 12, 16, 20, 24, 32, 48], "f": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}, "frank_n": [8, 12, 16, 20, 24], "grcar_n": [16, 32, 64], "random": {"n": [16, 32], "cond": [1.0, 100.0, 10000.0, 1000000.0, 100000000.0], "seeds": 3}, "suitesparse": {"n_min": 20, "n_max": 200, "max_matrices": 120, "nsym_max": 0.999}, "formats": ["fp64", "fp32", "bf16", "fp16"], "emulation_n_max": 132, "reference": {"start_bits": 256, "max_bits": 2048, "tol": 1e-20}, "timing": {"n": [32, 64, 128, 256, 512, 1024], "repeats": 5, "x": 1.01, "f": 0.5}, "conjecture_samples": 5000, "fail_factor": 1000.0, "holdout": {"n_min": 201, "n_max": 500, "max_matrices": 120, "nsym_max": 0.999}, "estimators": {"alarm_factor": 1000.0, "repeats": 3, "cost_n_min": 100, "bootstrap": 2000}, "confirm": {"n_min": 501, "n_max": 1000, "max_matrices": 100, "nsym_max": 0.999, "per_problem": 3}, "final": {"permutations": 20, "permutations_large": 10, "large_n": 500, "confirm_reference": {"start_bits": 128, "max_bits": 512, "tol": 1e-20}, "alarm_factor": 1000.0, "fail_factor": 1000.0, "taus": [0.02, 0.05, 0.1, 0.2, 0.3, 0.5], "bootstrap": 2000}}
+2026-12-24 10:33:00,644 INFO 11_confirm | 67 matrices satisfy the criteria
+2026-12-24 10:33:00,649 INFO 11_confirm | 56 matrices from 37 problems after the sequence rule
+2026-12-24 10:33:00,650 INFO 11_confirm | 56 selected, sum of (n/1000)^3 = 25.1
+2026-12-24 10:34:11,214 INFO 11_confirm | 56 matrices, 56 references to compute
+2026-12-24 10:34:11,214 INFO 11_confirm | 61 GB memory available: 23 workers
+2026-12-24 10:50:14,723 INFO 11_confirm | [1/56] ss_Bai_rdb800l ok 963s
+2026-12-24 10:57:07,361 INFO 11_confirm | [2/56] ss_Bai_olm1000 ok 1376s
+2026-12-24 10:59:52,672 INFO 11_confirm | [3/56] ss_HB_orsirr_2 ok 1541s
+2026-12-24 11:00:00,975 INFO 11_confirm | [4/56] ss_FIDAP_ex25 ok 1550s
+2026-12-24 11:00:11,947 INFO 11_confirm | [5/56] ss_Bai_qh768 ok 1561s
+2026-12-24 11:01:48,868 INFO 11_confirm | [6/56] ss_Bai_bfwa782 ok 1658s
+2026-12-24 11:02:40,330 INFO 11_confirm | [7/56] ss_Morandini_rotor2 ok 1709s
+2026-12-24 11:05:40,493 INFO 11_confirm | [8/56] ss_Bai_qh882 ok 1889s
+2026-12-24 11:06:10,566 INFO 11_confirm | [9/56] ss_Bai_rdb968 ok 1919s
+2026-12-24 11:06:25,286 INFO 11_confirm | [10/56] ss_FIDAP_ex27 ok 1934s
+2026-12-24 11:08:03,548 INFO 11_confirm | [11/56] ss_HB_mcfe ok 1069s
+2026-12-24 11:09:15,463 INFO 11_confirm | [12/56] ss_Bai_cdde3 ok 2104s
+2026-12-24 11:12:40,254 INFO 11_confirm | [13/56] ss_Bai_cdde1 ok 2309s
+2026-12-24 11:14:42,609 INFO 11_confirm | [14/56] ss_HB_fs_680_1 ok 722s
+2026-12-24 11:14:43,779 INFO 11_confirm | [15/56] ss_HB_fs_680_3 ok 513s
+2026-12-24 11:15:06,099 INFO 11_confirm | [16/56] ss_HB_fs_680_2 ok 566s
+2026-12-24 11:16:25,671 INFO 11_confirm | [17/56] ss_HB_fs_760_1 ok 1158s
+2026-12-24 11:17:39,169 INFO 11_confirm | [18/56] ss_HB_nnc666 ok 674s
+2026-12-24 11:17:50,999 INFO 11_confirm | [19/56] ss_HB_bp_1600 ok 2620s
+2026-12-24 11:19:58,033 INFO 11_confirm | [20/56] ss_HB_jpwh_991 ok 2747s
+2026-12-24 11:20:35,941 INFO 11_confirm | [21/56] ss_Rommes_S10PI_n ok 1127s
+2026-12-24 11:21:08,482 INFO 11_confirm | [22/56] ss_Rommes_M10PI_n ok 1257s
+2026-12-24 11:21:15,465 INFO 11_confirm | [23/56] ss_HB_fs_760_2 ok 1283s
+2026-12-24 11:21:26,491 INFO 11_confirm | [24/56] ss_Pajek_GD01_Acap unresolved 2835s
+2026-12-24 11:21:53,949 INFO 11_confirm | [25/56] ss_HB_fs_760_3 ok 1313s
+2026-12-24 11:22:14,577 INFO 11_confirm | [26/56] ss_HB_bp_0 ok 2883s
+2026-12-24 11:22:30,852 INFO 11_confirm | [27/56] ss_FIDAP_ex21 ok 468s
+2026-12-24 11:22:42,359 INFO 11_confirm | [28/56] ss_HB_steam2 ok 291s
+2026-12-24 11:23:28,314 INFO 11_confirm | [29/56] ss_HB_bp_800 ok 2957s
+2026-12-24 11:23:43,285 INFO 11_confirm | [30/56] ss_Bai_tub1000 ok 2972s
+2026-12-24 11:26:35,290 INFO 11_confirm | [31/56] ss_HB_pores_3 ok 309s
+2026-12-24 11:26:43,301 INFO 11_confirm | [32/56] ss_Bai_dwb512 ok 241s
+2026-12-24 11:27:20,186 INFO 11_confirm | [33/56] ss_HB_fs_541_3 ok 404s
+2026-12-24 11:28:02,502 INFO 11_confirm | [34/56] ss_Bai_pde900 ok 3231s
+2026-12-24 11:28:14,245 INFO 11_confirm | [35/56] ss_Bai_dwa512 ok 343s
+2026-12-24 11:28:49,561 INFO 11_confirm | [36/56] ss_HB_fs_541_1 ok 461s
+2026-12-24 11:28:54,569 INFO 11_confirm | [37/56] ss_HB_fs_541_4 ok 459s
+2026-12-24 11:28:58,237 INFO 11_confirm | [38/56] ss_Pajek_GD00_c unresolved 753s
+2026-12-24 11:29:07,220 INFO 11_confirm | [39/56] ss_Bai_ck656 ok 863s
+2026-12-24 11:29:16,743 INFO 11_confirm | [40/56] ss_Bai_dw256A ok 333s
+2026-12-24 11:30:20,352 INFO 11_confirm | [41/56] ss_Bai_dw256B ok 225s
+2026-12-24 11:30:27,484 INFO 11_confirm | [42/56] ss_Rommes_M10PI_n1 ok 514s
+2026-12-24 11:30:34,387 INFO 11_confirm | [43/56] ss_HB_shl_400 ok 1351s
+2026-12-24 11:30:44,361 INFO 11_confirm | [44/56] ss_Rommes_S10PI_n1 ok 510s
+2026-12-24 11:30:52,999 INFO 11_confirm | [45/56] ss_HB_lns_511 ok 250s
+2026-12-24 11:31:04,561 INFO 11_confirm | [46/56] ss_HB_lnsp_511 ok 224s
+2026-12-24 11:31:21,442 INFO 11_confirm | [47/56] ss_HB_shl_0 ok 1326s
+2026-12-24 11:31:45,410 INFO 11_confirm | [48/56] ss_CPM_cz628 ok 846s
+2026-12-24 11:31:46,736 INFO 11_confirm | [49/56] ss_HB_gre_512 ok 498s
+2026-12-24 11:32:19,021 INFO 11_confirm | [50/56] ss_HB_west0655 ok 1033s
+2026-12-24 11:32:30,092 INFO 11_confirm | [51/56] ss_JGD_Homology_ch5-5-b3 ok 752s
+2026-12-24 11:32:53,474 INFO 11_confirm | [52/56] ss_HB_shl_200 ok 1213s
+2026-12-24 11:36:47,634 INFO 11_confirm | [53/56] ss_HB_west0989 ok 3756s
+2026-12-24 11:38:42,352 INFO 11_confirm | [54/56] ss_Bai_cdde6 ok 3871s
+2026-12-24 11:47:08,379 INFO 11_confirm | [55/56] ss_HB_young3c unresolved 4377s
+2026-12-24 11:51:29,560 INFO 11_confirm | [56/56] ss_Fluorem_DK01R unresolved 4638s
+2026-12-24 11:51:29,587 INFO 11_confirm | done

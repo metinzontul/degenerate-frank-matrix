@@ -1,0 +1,19 @@
+Set,Format,Estimator,Decisions,Wrong,"Wrong, not flagged","Correct, flagged"
+confirmation set,fp64,Transpose,202,0,0,2
+confirmation set,fp64,Permutation,202,0,0,2
+DFM,fp32,Transpose,976,151,33,180
+DFM,fp32,Permutation,976,151,31,190
+DFM,fp64,Transpose,976,41,5,57
+DFM,fp64,Permutation,976,41,2,78
+hold-out set,fp32,Transpose,402,0,0,8
+hold-out set,fp32,Permutation,402,0,0,8
+hold-out set,fp64,Transpose,398,0,0,0
+hold-out set,fp64,Permutation,398,0,0,0
+random matrices,fp32,Transpose,96,0,0,4
+random matrices,fp32,Permutation,96,0,0,8
+random matrices,fp64,Transpose,96,0,0,0
+random matrices,fp64,Permutation,96,0,0,0
+"SuiteSparse, small",fp32,Transpose,244,5,0,10
+"SuiteSparse, small",fp32,Permutation,244,5,0,11
+"SuiteSparse, small",fp64,Transpose,244,0,0,0
+"SuiteSparse, small",fp64,Permutation,244,0,0,0

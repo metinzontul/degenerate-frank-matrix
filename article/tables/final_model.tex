@@ -1,0 +1,34 @@
+\begin{table}[ht]
+\centering
+\caption{Relative frequency of $|\zeta_1-\zeta_2|\leq\tau|\zeta_1|$ for simple eigenvalues.}
+\label{tab:final_model}
+\footnotesize
+\begin{tabular}{lllrrrrrrrr}
+\hline
+Eigenvalues & Format & Second solve & Matrices & Correlation & $\tau=0.02$ & $\tau=0.05$ & $\tau=0.1$ & $\tau=0.2$ & $\tau=0.3$ & $\tau=0.5$ \\
+\hline
+nonreal & fp32 & One permutation & 41 & 0.122 & $7.0\times10^{-4}$ & $2.2\times10^{-3}$ & $6.9\times10^{-3}$ & 0.0239 & 0.0497 & 0.123 \\
+nonreal & fp32 & Two permutations & 41 & -- & $8.5\times10^{-6}$ & $2.8\times10^{-5}$ & $1.8\times10^{-4}$ & $1.5\times10^{-3}$ & $5.8\times10^{-3}$ & 0.0286 \\
+nonreal & fp32 & Three permutations & 41 & -- & $6.4\times10^{-7}$ & $1.5\times10^{-6}$ & $1.3\times10^{-5}$ & $1.9\times10^{-4}$ & $1.1\times10^{-3}$ & $9.4\times10^{-3}$ \\
+nonreal & fp32 & Transpose & 41 & 0.198 & $1.2\times10^{-3}$ & $3.1\times10^{-3}$ & $7.5\times10^{-3}$ & 0.0455 & 0.0635 & 0.139 \\
+nonreal & fp32 & Componentwise perturbation & 41 & 0.223 & $1.7\times10^{-4}$ & $2.1\times10^{-3}$ & $9.0\times10^{-3}$ & 0.0255 & 0.0523 & 0.153 \\
+nonreal & fp64 & One permutation & 66 & 0.0174 & $7.8\times10^{-4}$ & $3.0\times10^{-3}$ & $8.1\times10^{-3}$ & 0.0237 & 0.0451 & 0.105 \\
+nonreal & fp64 & Two permutations & 66 & -- & $1.9\times10^{-6}$ & $2.1\times10^{-4}$ & $1.0\times10^{-3}$ & $3.2\times10^{-3}$ & $8.2\times10^{-3}$ & 0.0249 \\
+nonreal & fp64 & Three permutations & 66 & -- & 0 & $3.3\times10^{-5}$ & $3.0\times10^{-4}$ & $1.1\times10^{-3}$ & $3.7\times10^{-3}$ & 0.011 \\
+nonreal & fp64 & Transpose & 66 & 0.0458 & $8.3\times10^{-4}$ & $1.7\times10^{-3}$ & 0.0186 & 0.0358 & 0.0635 & 0.113 \\
+nonreal & fp64 & Componentwise perturbation & 66 & 0.119 & $1.3\times10^{-3}$ & 0.0117 & 0.0137 & 0.0233 & 0.0585 & 0.142 \\
+real & fp32 & One permutation & 215 & $4.7\times10^{-3}$ & $7.7\times10^{-3}$ & 0.0145 & 0.0273 & 0.0542 & 0.0813 & 0.14 \\
+real & fp32 & Two permutations & 215 & -- & $1.3\times10^{-4}$ & $2.9\times10^{-4}$ & $1.0\times10^{-3}$ & $4.1\times10^{-3}$ & $9.1\times10^{-3}$ & 0.0262 \\
+real & fp32 & Three permutations & 215 & -- & $3.6\times10^{-6}$ & $8.3\times10^{-6}$ & $5.3\times10^{-5}$ & $4.1\times10^{-4}$ & $1.4\times10^{-3}$ & $6.3\times10^{-3}$ \\
+real & fp32 & Transpose & 215 & 0.0558 & 0.0126 & 0.0222 & 0.0374 & 0.068 & 0.102 & 0.176 \\
+real & fp32 & Componentwise perturbation & 215 & 0.227 & $7.9\times10^{-3}$ & 0.015 & 0.0384 & 0.0628 & 0.108 & 0.206 \\
+real & fp64 & One permutation & 323 & 0.0167 & $1.0\times10^{-2}$ & 0.016 & 0.0276 & 0.0534 & 0.0801 & 0.137 \\
+real & fp64 & Two permutations & 323 & -- & $2.4\times10^{-4}$ & $4.3\times10^{-4}$ & $1.1\times10^{-3}$ & $4.3\times10^{-3}$ & $9.5\times10^{-3}$ & 0.0273 \\
+real & fp64 & Three permutations & 323 & -- & $8.1\times10^{-6}$ & $1.7\times10^{-5}$ & $6.4\times10^{-5}$ & $4.8\times10^{-4}$ & $1.6\times10^{-3}$ & $7.3\times10^{-3}$ \\
+real & fp64 & Transpose & 323 & 0.0173 & 0.0121 & 0.0179 & 0.0303 & 0.0528 & 0.0797 & 0.133 \\
+real & fp64 & Componentwise perturbation & 323 & 0.134 & 0.0186 & 0.0293 & 0.0511 & 0.0933 & 0.138 & 0.217 \\
+real &  & Model, one solve & -- & 0 & $6.4\times10^{-3}$ & 0.0159 & 0.0319 & 0.0641 & 0.0969 & 0.165 \\
+nonreal &  & Model, one solve & -- & 0 & $1.0\times10^{-4}$ & $6.3\times10^{-4}$ & $2.5\times10^{-3}$ & 0.0101 & 0.023 & 0.0659 \\
+\hline
+\end{tabular}
+\end{table}

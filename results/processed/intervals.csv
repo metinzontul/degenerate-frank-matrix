@@ -1,0 +1,11 @@
+data,unit,event,k,n,low,high
+real matrices,computations,large errors found,53,53,0.9327654536936989,1.0
+real matrices,computations,false alarms,0,465,0.0,0.007901690307376622
+real matrices,problems,large errors found,14,14,0.7683642383498834,1.0
+real matrices,problems,false alarms,0,57,0.0,0.06266748091448493
+without Sandia,computations,large errors found,43,43,0.9177888788458615,1.0
+without Sandia,computations,false alarms,0,265,0.0,0.013823860460125676
+without Sandia,problems,large errors found,13,13,0.752947361999529,1.0
+without Sandia,problems,false alarms,0,56,0.0,0.06375009666236217
+DFM,computations,large errors found,380,383,0.9772807311204094,0.9983817459844284
+DFM,computations,false alarms,52,625,0.06276010701357086,0.10767569915022968

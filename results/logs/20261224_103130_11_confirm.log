@@ -1,0 +1,63 @@
+2026-12-24 10:31:30,366 INFO 11_confirm | project=DFM config=config.json args={'quick': False, 'force': False, 'workers': 23, 'offline': False, 'select_only': True}
+2026-12-24 10:31:30,366 INFO 11_confirm | config={"seed": 20261223, "dfm": {"x": [1.5, 2.0, 5.0], "n": [8, 12, 16, 20, 24, 32, 48], "f": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}, "frank_n": [8, 12, 16, 20, 24], "grcar_n": [16, 32, 64], "random": {"n": [16, 32], "cond": [1.0, 100.0, 10000.0, 1000000.0, 100000000.0], "seeds": 3}, "suitesparse": {"n_min": 20, "n_max": 200, "max_matrices": 120, "nsym_max": 0.999}, "formats": ["fp64", "fp32", "bf16", "fp16"], "emulation_n_max": 132, "reference": {"start_bits": 256, "max_bits": 2048, "tol": 1e-20}, "timing": {"n": [32, 64, 128, 256, 512, 1024], "repeats": 5, "x": 1.01, "f": 0.5}, "conjecture_samples": 5000, "fail_factor": 1000.0, "holdout": {"n_min": 201, "n_max": 500, "max_matrices": 120, "nsym_max": 0.999}, "estimators": {"alarm_factor": 1000.0, "repeats": 3, "cost_n_min": 100, "bootstrap": 2000}, "confirm": {"n_min": 501, "n_max": 1000, "max_matrices": 100, "nsym_max": 0.999, "per_problem": 3}, "final": {"permutations": 20, "permutations_large": 10, "large_n": 500, "confirm_reference": {"start_bits": 128, "max_bits": 512, "tol": 1e-20}, "alarm_factor": 1000.0, "fail_factor": 1000.0, "taus": [0.02, 0.05, 0.1, 0.2, 0.3, 0.5], "bootstrap": 2000}}
+2026-12-24 10:31:30,371 INFO 11_confirm | 67 matrices satisfy the criteria
+2026-12-24 10:31:30,375 INFO 11_confirm | 56 matrices from 37 problems after the sequence rule
+2026-12-24 10:31:30,375 INFO 11_confirm | 56 selected, sum of (n/1000)^3 = 25.1
+2026-12-24 10:31:30,376 INFO 11_confirm | selection:
+                 problem       name     n                                             kind
+5                 HB/lns    lns_511   511             computational fluid dynamics problem
+21               HB/lnsp   lnsp_511   511             computational fluid dynamics problem
+10            Bai/dw256A     dw256A   512                         electromagnetics problem
+24            Bai/dw256B     dw256B   512                         electromagnetics problem
+34               Bai/dwa     dwa512   512                         electromagnetics problem
+41               Bai/dwb     dwb512   512                         electromagnetics problem
+8                 HB/gre    gre_512   512                          directed weighted graph
+9         Rommes/M10PI_n   M10PI_n1   528               eigenvalue/model reduction problem
+23        Rommes/S10PI_n   S10PI_n1   528               eigenvalue/model reduction problem
+32              HB/pores    pores_3   532             computational fluid dynamics problem
+1              HB/fs_541   fs_541_1   541                           2D/3D problem sequence
+27             HB/fs_541   fs_541_3   541                         subsequent 2D/3D problem
+35             HB/fs_541   fs_541_4   541                         subsequent 2D/3D problem
+39              HB/steam     steam2   600             computational fluid dynamics problem
+4   JGD_Homology/ch5-5-b   ch5-5-b3   600                            combinatorial problem
+0                 CPM/cz      cz628   628                                    2D/3D problem
+7           Pajek/GD00_c     GD00_c   638                              directed multigraph
+3                HB/west   west0655   655              chemical process simulation problem
+18                Bai/ck      ck656   656                                    2D/3D problem
+46              FIDAP/ex       ex21   656             computational fluid dynamics problem
+11                HB/shl      shl_0   663                    optimization problem sequence
+17                HB/shl    shl_200   663                  subsequent optimization problem
+29                HB/shl    shl_400   663                  subsequent optimization problem
+30                HB/nnc     nnc666   666                                    2D/3D problem
+19             HB/fs_680   fs_680_1   680                           2D/3D problem sequence
+42             HB/fs_680   fs_680_2   680                         subsequent 2D/3D problem
+48             HB/fs_680   fs_680_3   680                         subsequent 2D/3D problem
+33        Rommes/M10PI_n    M10PI_n   682               eigenvalue/model reduction problem
+40        Rommes/S10PI_n    S10PI_n   682               eigenvalue/model reduction problem
+31             HB/fs_760   fs_760_1   760                           2D/3D problem sequence
+52             HB/fs_760   fs_760_2   760                         subsequent 2D/3D problem
+55             HB/fs_760   fs_760_3   760                         subsequent 2D/3D problem
+38               HB/mcfe       mcfe   765                                    2D/3D problem
+12                Bai/qh      qh768   768                            power network problem
+47              Bai/bfwa    bfwa782   782                         electromagnetics problem
+14       Morandini/rotor     rotor2   791                               structural problem
+51               Bai/rdb    rdb800l   800             computational fluid dynamics problem
+25                 HB/bp       bp_0   822                    optimization problem sequence
+53                 HB/bp    bp_1600   822                  subsequent optimization problem
+62                 HB/bp     bp_800   822                  subsequent optimization problem
+2               HB/young    young3c   841                                acoustics problem
+57              FIDAP/ex       ex25   848             computational fluid dynamics problem
+26                Bai/qh      qh882   882                            power network problem
+59             HB/orsirr   orsirr_2   886             computational fluid dynamics problem
+45               Bai/pde     pde900   900                                    2D/3D problem
+61         Fluorem/DK01R      DK01R   903             computational fluid dynamics problem
+22       Pajek/GD01_Acap  GD01_Acap   953                              directed multigraph
+6               Bai/cdde      cdde1   961    computational fluid dynamics problem sequence
+28              Bai/cdde      cdde3   961  subsequent computational fluid dynamics problem
+49              Bai/cdde      cdde6   961  subsequent computational fluid dynamics problem
+63               Bai/rdb     rdb968   968             computational fluid dynamics problem
+64              FIDAP/ex       ex27   974             computational fluid dynamics problem
+20               HB/west   west0989   989              chemical process simulation problem
+13               HB/jpwh   jpwh_991   991                     semiconductor device problem
+65               Bai/olm    olm1000  1000             computational fluid dynamics problem
+66               Bai/tub    tub1000  1000             computational fluid dynamics problem

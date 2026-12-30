@@ -1,0 +1,10 @@
+2026-12-23 16:05:37,109 INFO 06_figures | root=~/DFM config=config.json args={'quick': False, 'force': False, 'workers': 23}
+2026-12-23 16:05:37,109 INFO 06_figures | config={"seed": 20261223, "dfm": {"x": [1.5, 2.0, 5.0], "n": [8, 12, 16, 20, 24, 32, 48], "f": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}, "frank_n": [8, 12, 16, 20, 24], "grcar_n": [16, 32, 64], "random": {"n": [16, 32], "cond": [1.0, 100.0, 10000.0, 1000000.0, 100000000.0], "seeds": 3}, "suitesparse": {"n_min": 20, "n_max": 200, "max_matrices": 120, "nsym_max": 0.999}, "formats": ["fp64", "fp32", "bf16", "fp16"], "emulation_n_max": 132, "reference": {"start_bits": 256, "max_bits": 2048, "tol": 1e-20}, "timing": {"n": [32, 64, 128, 256, 512, 1024], "repeats": 5, "x": 1.01, "f": 0.5}, "conjecture_samples": 5000, "fail_factor": 1000.0}
+2026-12-23 16:05:37,115 INFO 06_figures | main native solver in the figures: torch_cuda
+2026-12-23 16:05:37,935 INFO 06_figures | figure fig1_conditioning
+2026-12-23 16:05:38,658 INFO 06_figures | figure fig2_dfm_error_formats
+2026-12-23 16:05:39,257 INFO 06_figures | figure fig3_dfm_error_backends
+2026-12-23 16:05:40,341 INFO 06_figures | figure fig4_error_vs_conditioning
+2026-12-23 16:05:41,266 INFO 06_figures | figure fig5_prediction_real
+2026-12-23 16:05:41,935 INFO 06_figures | figure fig6_transpose_test
+2026-12-23 16:05:42,315 INFO 06_figures | figure fig7_timing

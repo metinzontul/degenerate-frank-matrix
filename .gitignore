@@ -1,0 +1,23 @@
+# generated or downloaded data
+dataset/*
+!dataset/.gitkeep
+!dataset/manifest.csv
+DFM_data.zip
+*.tar.gz
+results_quick/
+results/raw/eigenvalues/
+results/raw/estimators/
+results/raw/final/
+results/raw/sturm_eigenvalues/
+
+# manuscript files stay private
+article/*
+!article/.gitkeep
+!article/tables/
+!article/figures/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*:Zone.Identifier

@@ -1,0 +1,27 @@
+2026-12-23 16:01:18,533 INFO 03_experiments | root=~/DFM config=config.json args={'quick': False, 'force': False, 'workers': 23}
+2026-12-23 16:01:18,533 INFO 03_experiments | config={"seed": 20261223, "dfm": {"x": [1.5, 2.0, 5.0], "n": [8, 12, 16, 20, 24, 32, 48], "f": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}, "frank_n": [8, 12, 16, 20, 24], "grcar_n": [16, 32, 64], "random": {"n": [16, 32], "cond": [1.0, 100.0, 10000.0, 1000000.0, 100000000.0], "seeds": 3}, "suitesparse": {"n_min": 20, "n_max": 200, "max_matrices": 120, "nsym_max": 0.999}, "formats": ["fp64", "fp32", "bf16", "fp16"], "emulation_n_max": 132, "reference": {"start_bits": 256, "max_bits": 2048, "tol": 1e-20}, "timing": {"n": [32, 64, 128, 256, 512, 1024], "repeats": 5, "x": 1.01, "f": 0.5}, "conjecture_samples": 5000, "fail_factor": 1000.0}
+2026-12-23 16:01:20,148 INFO 03_experiments | backends: ['scipy_geev', 'scipy_gees', 'torch_cpu', 'torch_cuda', 'cupy_cuda', 'jax_gpu', 'emulated_qr'] | gpu: NVIDIA GeForce RTX 4080
+2026-12-23 16:01:20,153 INFO 03_experiments | scipy_geev fp64: 354 matrices
+2026-12-23 16:01:20,705 INFO 03_experiments | scipy_geev fp32: 354 matrices
+2026-12-23 16:01:21,290 INFO 03_experiments | scipy_gees fp64: 354 matrices
+2026-12-23 16:01:22,064 INFO 03_experiments | scipy_gees fp32: 354 matrices
+2026-12-23 16:01:22,907 INFO 03_experiments | torch_cpu fp64: 354 matrices
+2026-12-23 16:01:23,497 INFO 03_experiments | torch_cpu fp32: 354 matrices
+2026-12-23 16:01:23,961 INFO 03_experiments | torch_cuda fp64: 354 matrices
+2026-12-23 16:01:28,381 INFO 03_experiments | torch_cuda fp32: 354 matrices
+2026-12-23 16:01:31,429 INFO 03_experiments | cupy_cuda fp64: 354 matrices
+2026-12-23 16:01:35,681 INFO 03_experiments | cupy_cuda fp32: 354 matrices
+2026-12-23 16:01:38,600 INFO 03_experiments | jax_gpu fp64: 354 matrices
+2026-12-23 16:01:47,477 INFO 03_experiments | jax_gpu fp32: 354 matrices
+2026-12-23 16:01:56,722 INFO 03_experiments | emulated_qr fp32: 335 matrices
+2026-12-23 16:02:20,364 WARNING 03_experiments | emulated_qr fp32: 1 matrices without a finite result
+2026-12-23 16:02:20,372 INFO 03_experiments | emulated_qr bf16: 335 matrices
+2026-12-23 16:02:34,360 INFO 03_experiments | emulated_qr fp16: 335 matrices
+2026-12-23 16:02:50,018 WARNING 03_experiments | emulated_qr fp16: 18 matrices without a finite result
+2026-12-23 16:02:51,635 INFO 03_experiments | timing n=32 done
+2026-12-23 16:02:52,169 INFO 03_experiments | timing n=64 done
+2026-12-23 16:02:54,163 INFO 03_experiments | timing n=128 done
+2026-12-23 16:03:00,588 INFO 03_experiments | timing n=256 done
+2026-12-23 16:03:21,322 INFO 03_experiments | timing n=512 done
+2026-12-23 16:05:04,123 INFO 03_experiments | timing n=1024 done
+2026-12-23 16:05:29,559 INFO 03_experiments | done

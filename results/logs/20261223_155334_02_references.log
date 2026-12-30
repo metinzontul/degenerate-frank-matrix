@@ -1,0 +1,183 @@
+2026-12-23 15:53:34,205 INFO 02_references | root=~/DFM config=config.json args={'quick': False, 'force': False, 'workers': 23}
+2026-12-23 15:53:34,206 INFO 02_references | config={"seed": 20261223, "dfm": {"x": [1.5, 2.0, 5.0], "n": [8, 12, 16, 20, 24, 32, 48], "f": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}, "frank_n": [8, 12, 16, 20, 24], "grcar_n": [16, 32, 64], "random": {"n": [16, 32], "cond": [1.0, 100.0, 10000.0, 1000000.0, 100000000.0], "seeds": 3}, "suitesparse": {"n_min": 20, "n_max": 200, "max_matrices": 120, "nsym_max": 0.999}, "formats": ["fp64", "fp32", "bf16", "fp16"], "emulation_n_max": 132, "reference": {"start_bits": 256, "max_bits": 2048, "tol": 1e-20}, "timing": {"n": [32, 64, 128, 256, 512, 1024], "repeats": 5, "x": 1.01, "f": 0.5}, "conjecture_samples": 5000, "fail_factor": 1000.0}
+2026-12-23 15:53:34,354 INFO 02_references | 64 real matrices accepted
+2026-12-23 15:53:34,392 INFO 02_references | 354 matrices, 1560 references to compute, 23 workers
+2026-12-23 15:54:05,740 INFO 02_references | [1/1560] ss_Bai_rdb200 fp32 ok 31.3s
+2026-12-23 15:54:05,781 INFO 02_references | [2/1560] ss_HB_fs_183_1 fp16 ok 0.0s
+2026-12-23 15:54:07,358 INFO 02_references | [3/1560] ss_Bai_rdb200 fp16 ok 32.9s
+2026-12-23 15:54:08,051 INFO 02_references | [4/1560] ss_Bai_rdb200 bf16 ok 33.6s
+2026-12-23 15:54:09,880 INFO 02_references | [5/1560] ss_Bai_rdb200l fp32 ok 35.4s
+2026-12-23 15:54:10,330 INFO 02_references | [6/1560] ss_HB_fs_183_3 fp16 ok 0.5s
+2026-12-23 15:54:10,412 INFO 02_references | [7/1560] ss_Bai_rdb200l fp16 ok 35.9s
+2026-12-23 15:54:10,466 INFO 02_references | [8/1560] ss_Bai_rdb200l bf16 ok 35.9s
+2026-12-23 15:54:13,873 INFO 02_references | [9/1560] ss_Bai_bwm200 fp16 ok 39.3s
+2026-12-23 15:54:13,919 INFO 02_references | [10/1560] ss_HB_fs_183_4 fp16 ok 0.0s
+2026-12-23 15:54:14,111 INFO 02_references | [11/1560] ss_HB_fs_183_1 fp32 ok 39.5s
+2026-12-23 15:54:14,179 INFO 02_references | [12/1560] ss_Bai_bwm200 fp32 ok 39.7s
+2026-12-23 15:54:14,474 INFO 02_references | [13/1560] ss_Bai_bwm200 bf16 ok 39.9s
+2026-12-23 15:54:14,511 INFO 02_references | [14/1560] ss_HB_fs_183_6 fp16 ok 0.0s
+2026-12-23 15:54:15,107 INFO 02_references | [15/1560] ss_HB_fs_183_1 bf16 ok 40.6s
+2026-12-23 15:54:37,964 INFO 02_references | [16/1560] ss_Rajat_rajat14 fp32 ok 22.9s
+2026-12-23 15:54:39,983 INFO 02_references | [17/1560] ss_HB_gre_185 fp32 ok 65.5s
+2026-12-23 15:54:40,640 INFO 02_references | [18/1560] ss_HB_gre_185 bf16 ok 66.1s
+2026-12-23 15:54:40,976 INFO 02_references | [19/1560] ss_HB_gre_185 fp16 ok 66.5s
+2026-12-23 15:54:51,152 INFO 02_references | [20/1560] ss_HB_fs_183_3 fp32 ok 43.8s
+2026-12-23 15:54:51,871 INFO 02_references | [21/1560] ss_HB_fs_183_3 bf16 ok 43.8s
+2026-12-23 15:54:52,559 INFO 02_references | [22/1560] ss_HB_mcca fp16 ok 0.7s
+2026-12-23 15:54:56,961 INFO 02_references | [23/1560] ss_HB_fs_183_4 fp32 ok 46.5s
+2026-12-23 15:54:57,287 INFO 02_references | [24/1560] ss_HB_mcca fp32 ok 16.3s
+2026-12-23 15:54:57,803 INFO 02_references | [25/1560] ss_HB_fs_183_6 fp32 ok 43.7s
+2026-12-23 15:54:58,595 INFO 02_references | [26/1560] ss_HB_fs_183_4 bf16 ok 48.1s
+2026-12-23 15:54:59,149 INFO 02_references | [27/1560] ss_HB_fs_183_6 bf16 ok 45.0s
+2026-12-23 15:54:59,886 INFO 02_references | [28/1560] ss_HB_will199 fp32 ok 85.3s
+2026-12-23 15:55:00,668 INFO 02_references | [29/1560] ss_HB_will199 fp16 ok 86.1s
+2026-12-23 15:55:00,730 INFO 02_references | [30/1560] ss_HB_will199 bf16 ok 86.3s
+2026-12-23 15:55:01,248 INFO 02_references | [31/1560] ss_Rajat_rajat14 bf16 ok 23.3s
+2026-12-23 15:55:03,186 INFO 02_references | [32/1560] ss_Rajat_rajat14 fp16 ok 23.2s
+2026-12-23 15:55:07,574 INFO 02_references | [33/1560] ss_HB_mcca bf16 ok 16.4s
+2026-12-23 15:55:42,631 INFO 02_references | [34/1560] ss_Bai_lop163 fp32 ok 41.4s
+2026-12-23 15:55:45,051 INFO 02_references | [35/1560] ss_Bai_lop163 bf16 ok 41.9s
+2026-12-23 15:55:49,298 INFO 02_references | [36/1560] ss_Bai_lop163 fp16 ok 41.7s
+2026-12-23 15:55:49,322 INFO 02_references | [37/1560] ss_HB_west0167 fp32 ok 50.2s
+2026-12-23 15:55:49,528 INFO 02_references | [38/1560] ss_HB_west0156 fp16 ok 0.2s
+2026-12-23 15:55:50,202 INFO 02_references | [39/1560] ss_HB_west0167 bf16 ok 50.3s
+2026-12-23 15:56:08,372 INFO 02_references | [40/1560] ss_Pajek_GD96_d fp32 ok 71.4s
+2026-12-23 15:56:09,519 INFO 02_references | [41/1560] ss_Pajek_GD96_d bf16 ok 72.2s
+2026-12-23 15:56:09,986 INFO 02_references | [42/1560] ss_Pajek_GD96_d fp16 ok 72.2s
+2026-12-23 15:56:17,556 INFO 02_references | [43/1560] ss_HB_mcca fp64 ok 96.9s
+2026-12-23 15:56:22,026 INFO 02_references | [44/1560] ss_CPM_cz148 fp32 ok 31.8s
+2026-12-23 15:56:27,069 INFO 02_references | [45/1560] ss_HB_west0156 fp32 ok 42.0s
+2026-12-23 15:56:30,341 INFO 02_references | [46/1560] ss_HB_west0156 bf16 ok 41.0s
+2026-12-23 15:56:37,181 INFO 02_references | [47/1560] ss_Rajat_rajat14 fp64 ok 142.7s
+2026-12-23 15:56:40,525 INFO 02_references | [48/1560] ss_CPM_cz148 bf16 ok 32.2s
+2026-12-23 15:56:41,756 INFO 02_references | [49/1560] ss_CPM_cz148 fp16 ok 32.2s
+2026-12-23 15:56:43,824 INFO 02_references | [50/1560] ss_HB_impcol_c fp32 ok 26.3s
+2026-12-23 15:56:51,838 INFO 02_references | [51/1560] ss_HB_impcol_c fp16 ok 24.8s
+2026-12-23 15:57:00,778 INFO 02_references | [52/1560] ss_Rajat_rajat11 fp32 ok 8.9s
+2026-12-23 15:57:00,826 INFO 02_references | [53/1560] ss_Bai_rdb200 fp64 ok 206.4s
+2026-12-23 15:57:07,712 INFO 02_references | [54/1560] ss_Bai_rw136 fp32 ok 30.5s
+2026-12-23 15:57:09,416 INFO 02_references | [55/1560] ss_Rajat_rajat11 fp16 ok 8.6s
+2026-12-23 15:57:09,643 INFO 02_references | [56/1560] ss_Bai_rw136 bf16 ok 29.1s
+2026-12-23 15:57:10,116 INFO 02_references | [57/1560] ss_Rajat_rajat11 bf16 ok 9.3s
+2026-12-23 15:57:11,059 INFO 02_references | [58/1560] ss_Bai_rw136 fp16 ok 29.3s
+2026-12-23 15:57:19,144 INFO 02_references | [59/1560] ss_HB_impcol_c fp64 ok 69.2s
+2026-12-23 15:57:19,957 INFO 02_references | [60/1560] ss_HB_west0167 fp16 ok 139.3s
+2026-12-23 15:57:22,408 INFO 02_references | [61/1560] ss_Bai_rdb200l fp64 ok 227.9s
+2026-12-23 15:57:27,837 INFO 02_references | [62/1560] ss_HB_lns_131 fp16 ok 5.4s
+2026-12-23 15:57:29,268 INFO 02_references | [63/1560] ss_HB_impcol_c bf16 ok 67.2s
+2026-12-23 15:57:33,096 INFO 02_references | [64/1560] ss_HB_west0132 fp16 ok 23.0s
+2026-12-23 15:57:33,372 INFO 02_references | [65/1560] ss_HB_west0132 fp32 ok 24.0s
+2026-12-23 15:57:33,454 INFO 02_references | [66/1560] ss_HB_lnsp_131 fp16 ok 0.1s
+2026-12-23 15:57:33,905 INFO 02_references | [67/1560] ss_HB_lns_131 fp32 ok 14.8s
+2026-12-23 15:57:34,136 INFO 02_references | [68/1560] ss_HB_west0132 bf16 ok 24.5s
+2026-12-23 15:57:34,570 INFO 02_references | [69/1560] ss_HB_lns_131 bf16 ok 14.6s
+2026-12-23 15:57:36,117 INFO 02_references | [70/1560] ss_HB_arc130 fp16 ok 1.5s
+2026-12-23 15:57:38,661 INFO 02_references | [71/1560] ss_Rajat_rajat11 fp64 ok 54.8s
+2026-12-23 15:57:40,243 INFO 02_references | [72/1560] ss_HB_lnsp_131 fp32 ok 11.0s
+2026-12-23 15:57:41,992 INFO 02_references | [73/1560] ss_HB_arc130 bf16 ok 7.9s
+2026-12-23 15:57:44,010 INFO 02_references | [74/1560] ss_HB_lnsp_131 bf16 ok 10.9s
+2026-12-23 15:57:48,688 INFO 02_references | [75/1560] ss_HB_arc130 fp32 ok 14.8s
+2026-12-23 15:57:56,657 INFO 02_references | [76/1560] ss_Pajek_GD98_b fp32 ok 18.0s
+2026-12-23 15:57:57,447 INFO 02_references | [77/1560] ss_Pajek_GD98_b bf16 ok 17.2s
+2026-12-23 15:57:59,262 INFO 02_references | [78/1560] ss_Pajek_GD98_b fp16 ok 17.3s
+2026-12-23 15:57:59,320 INFO 02_references | [79/1560] ss_Morandini_robot fp32 ok 10.6s
+2026-12-23 15:58:00,979 INFO 02_references | [80/1560] ss_Bai_bwm200 fp64 ok 266.5s
+2026-12-23 15:58:07,145 INFO 02_references | [81/1560] ss_Morandini_robot bf16 ok 10.5s
+2026-12-23 15:58:07,474 INFO 02_references | [82/1560] ss_Morandini_robot fp16 ok 10.0s
+2026-12-23 15:58:16,210 INFO 02_references | [83/1560] ss_HB_gre_115 fp32 ok 16.9s
+2026-12-23 15:58:17,085 INFO 02_references | [84/1560] ss_HB_gre_115 bf16 ok 16.1s
+2026-12-23 15:58:23,887 INFO 02_references | [85/1560] ss_HB_gre_115 fp16 ok 16.7s
+2026-12-23 15:58:26,335 INFO 02_references | [86/1560] ss_HB_gent113 fp32 ok 10.1s
+2026-12-23 15:58:27,048 INFO 02_references | [87/1560] ss_HB_gent113 bf16 ok 10.0s
+2026-12-23 15:58:29,541 INFO 02_references | [88/1560] ss_HB_fs_183_1 fp64 ok 295.1s
+2026-12-23 15:58:29,715 INFO 02_references | [89/1560] ss_Pajek_GD96_b fp32 ok 2.7s
+2026-12-23 15:58:32,272 INFO 02_references | [90/1560] ss_Pajek_GD96_b bf16 ok 2.7s
+2026-12-23 15:58:32,353 INFO 02_references | [91/1560] ss_Pajek_GD96_b fp16 ok 2.6s
+2026-12-23 15:58:33,366 INFO 02_references | [92/1560] ss_JGD_Homology_n3c6-b1 fp32 ok 1.0s
+2026-12-23 15:58:34,188 INFO 02_references | [93/1560] ss_HB_gent113 fp16 ok 10.3s
+2026-12-23 15:58:34,363 INFO 02_references | [94/1560] ss_JGD_Homology_n3c6-b1 bf16 ok 1.0s
+2026-12-23 15:58:35,192 INFO 02_references | [95/1560] ss_JGD_Homology_n3c6-b1 fp16 ok 1.0s
+2026-12-23 15:58:39,028 INFO 02_references | [96/1560] ss_JGD_Homology_n3c6-b1 fp64 ok 6.8s
+2026-12-23 15:58:45,520 INFO 02_references | [97/1560] ss_HB_lnsp_131 fp64 ok 77.7s
+2026-12-23 15:58:45,869 INFO 02_references | [98/1560] ss_Pajek_GD96_b fp64 ok 19.5s
+2026-12-23 15:58:49,852 INFO 02_references | [99/1560] ss_HB_lns_131 fp64 ok 98.8s
+2026-12-23 15:58:49,916 INFO 02_references | [100/1560] ss_Pajek_GD99_c fp32 ok 14.7s
+2026-12-23 15:58:52,855 INFO 02_references | [101/1560] ss_Morandini_robot fp64 ok 68.8s
+2026-12-23 15:58:53,681 INFO 02_references | [102/1560] ss_Pajek_GD99_c bf16 ok 14.7s
+2026-12-23 15:58:59,091 INFO 02_references | [103/1560] ss_HB_fs_183_3 fp64 ok 293.3s
+2026-12-23 15:58:59,744 INFO 02_references | [104/1560] ss_Pajek_GD99_c fp16 ok 14.2s
+2026-12-23 15:58:59,999 INFO 02_references | [105/1560] ss_Bai_ck104 fp32 ok 10.1s
+2026-12-23 15:59:00,281 INFO 02_references | [106/1560] ss_Bai_ck104 bf16 ok 10.4s
+2026-12-23 15:59:02,095 INFO 02_references | [107/1560] ss_HB_arc130 fp64 ok 88.6s
+2026-12-23 15:59:02,953 INFO 02_references | [108/1560] ss_Bai_ck104 fp16 ok 10.1s
+2026-12-23 15:59:08,683 INFO 02_references | [110/1560] ss_MathWorks_pivtol fp32 ok 9.6s
+2026-12-23 15:59:08,956 INFO 02_references | [111/1560] ss_MathWorks_pivtol bf16 ok 9.2s
+2026-12-23 15:59:09,195 INFO 02_references | [112/1560] ss_MathWorks_pivtol fp16 ok 9.2s
+2026-12-23 15:59:11,729 INFO 02_references | [114/1560] ss_HB_fs_183_6 fp64 ok 297.8s
+2026-12-23 15:59:16,691 INFO 02_references | [119/1560] ss_HB_gent113 fp64 ok 69.2s
+2026-12-23 15:59:19,935 INFO 02_references | [120/1560] ss_CPM_cz148 fp64 ok 210.4s
+2026-12-23 15:59:23,327 INFO 02_references | [123/1560] ss_HB_fs_183_4 fp64 ok 313.0s
+2026-12-23 15:59:35,318 INFO 02_references | [132/1560] ss_Bai_lop163 fp64 ok 274.6s
+2026-12-23 15:59:41,745 INFO 02_references | [138/1560] ss_Bai_rw136 fp64 ok 191.4s
+2026-12-23 15:59:43,737 INFO 02_references | [140/1560] ss_Pajek_GD98_b fp64 ok 127.6s
+2026-12-23 15:59:44,406 INFO 02_references | [141/1560] ss_HB_gre_115 fp64 ok 105.1s
+2026-12-23 15:59:48,166 INFO 02_references | [150/1560] ss_Pajek_GD95_b fp32 ok 0.9s
+2026-12-23 15:59:51,559 INFO 02_references | [153/1560] ss_HB_west0132 fp64 ok 163.8s
+2026-12-23 15:59:54,690 INFO 02_references | [157/1560] ss_Bai_ck104 fp64 ok 68.8s
+2026-12-23 15:59:55,110 INFO 02_references | [158/1560] ss_Pajek_GD99_c fp64 ok 80.7s
+2026-12-23 15:59:58,088 INFO 02_references | [162/1560] ss_MathWorks_pivtol fp64 ok 64.4s
+2026-12-23 16:00:05,963 INFO 02_references | [180/1560] ss_HB_west0156 fp64 ok 263.3s
+2026-12-23 16:00:12,722 INFO 02_references | [200/1560] dfm_x1.5_n48_f0.2 bf16 ok 0.9s
+2026-12-23 16:00:18,739 INFO 02_references | [250/1560] dfm_x1.5_n48_f0.95 fp16 ok 1.0s
+2026-12-23 16:00:23,928 INFO 02_references | [300/1560] dfm_x2.0_n48_f0.9 exact ok 0.8s
+2026-12-23 16:00:26,685 INFO 02_references | [350/1560] dfm_x5.0_n48_f0.8 fp16 ok 0.0s
+2026-12-23 16:00:27,390 INFO 02_references | [366/1560] ss_HB_west0167 fp64 ok 328.8s
+2026-12-23 16:00:29,302 INFO 02_references | [400/1560] ss_Pajek_GlossGT fp64 ok 40.8s
+2026-12-23 16:00:30,514 INFO 02_references | [450/1560] dfm_x1.5_n32_f0.99 exact ok 0.2s
+2026-12-23 16:00:32,264 INFO 02_references | [500/1560] dfm_x2.0_n32_f0.1 fp64 ok 1.8s
+2026-12-23 16:00:33,226 INFO 02_references | [550/1560] dfm_x5.0_n32_f0.8 fp32 ok 0.1s
+2026-12-23 16:00:34,303 INFO 02_references | [600/1560] rand_n32_c1e+00_s1 fp64 ok 0.8s
+2026-12-23 16:00:36,289 INFO 02_references | [650/1560] dfm_x1.5_n24_f0.2 exact ok 0.1s
+2026-12-23 16:00:37,467 INFO 02_references | [700/1560] dfm_x2.0_n24_f0.0 bf16 ok 0.1s
+2026-12-23 16:00:38,230 INFO 02_references | [750/1560] dfm_x2.0_n24_f0.9 fp16 ok 0.1s
+2026-12-23 16:00:38,608 INFO 02_references | [800/1560] dfm_x5.0_n24_f0.1 fp64 ok 0.3s
+2026-12-23 16:00:39,036 INFO 02_references | [850/1560] dfm_x1.5_n20_f0.3 fp16 ok 0.1s
+2026-12-23 16:00:39,543 INFO 02_references | [900/1560] ss_Pajek_GD02_a fp64 ok 0.8s
+2026-12-23 16:00:39,936 INFO 02_references | [950/1560] dfm_x5.0_n20_f0.5 fp32 ok 0.0s
+2026-12-23 16:00:40,172 INFO 02_references | [1000/1560] frank_n20 fp32 ok 0.1s
+2026-12-23 16:00:40,394 INFO 02_references | [1050/1560] dfm_x1.5_n16_f0.0 fp64 ok 0.3s
+2026-12-23 16:00:40,664 INFO 02_references | [1100/1560] frank_n20 fp64 ok 0.6s
+2026-12-23 16:00:40,812 INFO 02_references | [1150/1560] dfm_x5.0_n16_f0.2 fp64 ok 0.1s
+2026-12-23 16:00:41,009 INFO 02_references | [1200/1560] rand_n16_c1e+04_s0 bf16 ok 0.1s
+2026-12-23 16:00:41,272 INFO 02_references | [1250/1560] dfm_x1.5_n12_f0.4 bf16 ok 0.0s
+2026-12-23 16:00:41,420 INFO 02_references | [1300/1560] dfm_x2.0_n12_f0.4 fp32 ok 0.0s
+2026-12-23 16:00:41,533 INFO 02_references | [1350/1560] dfm_x2.0_n12_f0.4 fp64 ok 0.1s
+2026-12-23 16:00:41,598 INFO 02_references | [1400/1560] dfm_x1.5_n8_f0.2 fp16 ok 0.0s
+2026-12-23 16:00:41,699 INFO 02_references | [1450/1560] dfm_x1.5_n8_f0.99 exact ok 0.0s
+2026-12-23 16:00:41,729 INFO 02_references | [1500/1560] dfm_x5.0_n8_f0.3 fp16 ok 0.0s
+2026-12-23 16:00:41,753 INFO 02_references | [1550/1560] frank_n8 bf16 ok 0.0s
+2026-12-23 16:00:42,692 INFO 02_references | [1557/1560] ss_HB_gre_185 fp64 ok 428.1s
+2026-12-23 16:01:05,946 INFO 02_references | [1559/1560] ss_Pajek_GD96_d fp64 ok 373.4s
+2026-12-23 16:01:17,905 INFO 02_references | [1560/1560] ss_HB_will199 fp64 ok 463.4s
+2026-12-23 16:01:18,200 INFO 02_references | reference status:
+family       fmt   status
+dfm          bf16  ok        252
+             fp16  ok        252
+             fp32  ok        252
+             fp64  ok        252
+frank        bf16  ok          5
+             fp16  ok          5
+             fp32  ok          5
+             fp64  ok          5
+grcar        bf16  ok          3
+             fp16  ok          3
+             fp32  ok          3
+             fp64  ok          3
+random       bf16  ok         30
+             fp16  ok         30
+             fp32  ok         30
+             fp64  ok         30
+suitesparse  bf16  ok         64
+             fp16  ok         64
+             fp32  ok         64
+             fp64  ok         64

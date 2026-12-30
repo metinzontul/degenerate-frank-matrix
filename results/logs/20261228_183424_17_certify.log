@@ -1,0 +1,66 @@
+2026-12-28 18:34:24,653 INFO 17_certify | project=DFM config=config.json args={'quick': False, 'force': False, 'workers': 23, 'large_only': True}
+2026-12-28 18:34:24,653 INFO 17_certify | config={"seed": 20261223, "dfm": {"x": [1.5, 2.0, 5.0], "n": [8, 12, 16, 20, 24, 32, 48], "f": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}, "frank_n": [8, 12, 16, 20, 24], "grcar_n": [16, 32, 64], "random": {"n": [16, 32], "cond": [1.0, 100.0, 10000.0, 1000000.0, 100000000.0], "seeds": 3}, "suitesparse": {"n_min": 20, "n_max": 200, "max_matrices": 120, "nsym_max": 0.999}, "formats": ["fp64", "fp32", "bf16", "fp16"], "emulation_n_max": 132, "reference": {"start_bits": 256, "max_bits": 2048, "tol": 1e-20}, "timing": {"n": [32, 64, 128, 256, 512, 1024], "repeats": 5, "x": 1.01, "f": 0.5}, "conjecture_samples": 5000, "fail_factor": 1000.0, "holdout": {"n_min": 201, "n_max": 500, "max_matrices": 120, "nsym_max": 0.999}, "estimators": {"alarm_factor": 1000.0, "repeats": 3, "cost_n_min": 100, "bootstrap": 2000}, "confirm": {"n_min": 501, "n_max": 1000, "max_matrices": 100, "nsym_max": 0.999, "per_problem": 3}, "final": {"permutations": 20, "permutations_large": 10, "large_n": 500, "confirm_reference": {"start_bits": 128, "max_bits": 512, "tol": 1e-20}, "alarm_factor": 1000.0, "fail_factor": 1000.0, "taus": [0.02, 0.05, 0.1, 0.2, 0.3, 0.5], "bootstrap": 2000}, "platoon": {"k0": 1.0, "b0": 0.5, "eps": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5], "N": [10, 25, 50, 75, 100, 125, 150, 175, 200], "permutations": 5}}
+2026-12-28 18:34:24,677 INFO 17_certify | 571 references, 571 to do, 23 workers
+2026-12-28 18:34:25,399 INFO 17_certify | [25/571] dfm_x1.5_n8_f0.9 fp32 bound 1.1e-34 1s 
+2026-12-28 18:34:25,438 INFO 17_certify | [50/571] dfm_x1.5_n16_f0.95 fp64 bound 9.4e-34 0s 
+2026-12-28 18:34:25,472 INFO 17_certify | [75/571] rand_n16_c1e+06_s2 fp32 bound 4.6e-38 0s 
+2026-12-28 18:34:25,513 INFO 17_certify | [100/571] dfm_x2.0_n20_f0.99 fp64 bound 2.6e-33 0s 
+2026-12-28 18:34:25,582 INFO 17_certify | [125/571] dfm_x1.5_n24_f0.95 fp32 bound 1.3e-33 0s 
+2026-12-28 18:34:25,693 INFO 17_certify | [150/571] dfm_x1.5_n32_f0.2 fp64 bound 5.0e-33 0s 
+2026-12-28 18:34:25,951 INFO 17_certify | [175/571] dfm_x1.5_n48_f0.4 fp32 bound 3.5e-33 0s 
+2026-12-28 18:34:26,357 INFO 17_certify | [200/571] dfm_x1.5_n48_f0.99 fp32 bound 6.2e-34 0s 
+2026-12-28 18:34:27,422 INFO 17_certify | [225/571] ss_Pajek_GD01_a fp64 bound 4.1e-34 0s 
+2026-12-28 18:34:27,593 INFO 17_certify | [226/571] ss_Pajek_GD01_a fp32 bound 4.1e-34 0s 
+2026-12-28 18:34:30,631 INFO 17_certify | [227/571] ss_HB_impcol_e fp64 bound 4.4e-35 4s 
+2026-12-28 18:34:50,574 INFO 17_certify | [236/571] ss_HB_gre_216b fp64 bound 9.9e-25 24s 
+2026-12-28 18:34:51,510 INFO 17_certify | [237/571] ss_HB_gre_216b fp32 bound 1.1e-24 25s 
+2026-12-28 18:34:52,297 INFO 17_certify | [238/571] ss_HB_nnc261 fp64 bound 8.2e-24 26s 
+2026-12-28 18:34:57,300 INFO 17_certify | [239/571] ss_Bai_pde225 fp32 bound 6.4e-31 31s 
+2026-12-28 18:34:59,343 INFO 17_certify | [240/571] ss_Bai_pde225 fp64 bound 6.7e-31 33s 
+2026-12-28 18:34:59,463 INFO 17_certify | [250/571] dfm_x1.5_n8_f0.4 fp64 bound 5.4e-34 0s 
+2026-12-28 18:34:59,730 INFO 17_certify | [275/571] dfm_x2.0_n8_f0.95 fp32 bound 1.5e-33 0s 
+2026-12-28 18:34:59,929 INFO 17_certify | [300/571] dfm_x5.0_n8_f0.95 fp64 bound 5.6e-34 0s 
+2026-12-28 18:35:00,413 INFO 17_certify | [325/571] dfm_x2.0_n12_f0.8 fp64 bound 2.6e-33 0s 
+2026-12-28 18:35:00,744 INFO 17_certify | [350/571] ss_Bai_bfwa398 fp64 bound 4.7e-33 30s 
+2026-12-28 18:35:01,158 INFO 17_certify | [375/571] dfm_x5.0_n16_f0.2 fp32 bound 6.8e-34 0s 
+2026-12-28 18:35:01,572 INFO 17_certify | [400/571] dfm_x2.0_n20_f0.2 fp32 bound 1.8e-33 0s 
+2026-12-28 18:35:02,146 INFO 17_certify | [425/571] dfm_x5.0_n20_f0.6 fp64 bound 1.2e-34 0s 
+2026-12-28 18:35:03,141 INFO 17_certify | [450/571] dfm_x2.0_n24_f0.6 fp64 bound 1.3e-33 0s 
+2026-12-28 18:35:03,954 INFO 17_certify | [475/571] dfm_x2.0_n32_f0.0 fp32 bound 1.5e-33 0s 
+2026-12-28 18:35:05,949 INFO 17_certify | [500/571] dfm_x5.0_n32_f0.5 fp32 bound 7.8e-34 0s 
+2026-12-28 18:35:10,367 INFO 17_certify | [525/571] dfm_x2.0_n48_f0.5 fp32 bound 1.3e-33 1s 
+2026-12-28 18:35:13,499 INFO 17_certify | [548/571] ss_TOKAMAK_utm300 fp64 bound 1.1e-31 46s 
+2026-12-28 18:35:16,589 INFO 17_certify | [550/571] ss_TOKAMAK_utm300 fp32 bound 1.4e-31 49s 
+2026-12-28 18:36:30,227 INFO 17_certify | [553/571] ss_Sandia_oscil_dcop_01 fp64 bound 2.9e-23 114s 
+2026-12-28 18:36:34,848 INFO 17_certify | [554/571] ss_Sandia_oscil_dcop_55 fp64 bound 3.7e-20 110s 
+2026-12-28 18:36:36,999 INFO 17_certify | [555/571] ss_Sandia_oscil_dcop_03 fp64 bound 4.3e-25 117s 
+2026-12-28 18:36:40,603 INFO 17_certify | [556/571] ss_Sandia_oscil_dcop_02 fp64 bound 7.9e-22 124s 
+2026-12-28 18:36:41,208 INFO 17_certify | [557/571] ss_Sandia_oscil_dcop_04 fp64 bound 8.5e-33 119s 
+2026-12-28 18:36:42,677 INFO 17_certify | [558/571] ss_Sandia_oscil_dcop_05 fp64 bound 6.8e-33 118s 
+2026-12-28 18:36:51,795 INFO 17_certify | [559/571] ss_HB_hor_131 fp64 bound 1.4e-30 122s 
+2026-12-28 18:36:54,246 INFO 17_certify | [560/571] ss_HB_hor_131 fp32 bound 1.4e-30 126s 
+2026-12-28 18:36:56,019 INFO 17_certify | [561/571] ss_JGD_CAG_CAG_mat364 fp64 bound 1.6e-18 148s singular matrix in solve()
+2026-12-28 18:36:58,885 INFO 17_certify | [562/571] ss_JGD_CAG_CAG_mat364 fp32 bound 1.6e-18 151s singular matrix in solve()
+2026-12-28 18:38:26,272 INFO 17_certify | [565/571] ss_Bai_rw496 fp64 bound 9.1e-27 215s 
+2026-12-28 18:38:29,390 INFO 17_certify | [566/571] ss_Bai_rw496 fp32 bound 8.7e-27 219s 
+2026-12-28 18:42:58,707 INFO 17_certify | [567/571] ss_Newman_celegansneural fp64 bound 3.7e-34 512s 
+2026-12-28 19:00:58,331 INFO 17_certify | [568/571] ss_MathWorks_Harvard500 fp64 bound 1.1e-20 1561s 
+2026-12-28 19:01:22,192 INFO 17_certify | [569/571] ss_MathWorks_Harvard500 fp32 bound 1.1e-20 1590s 
+2026-12-28 19:12:13,012 INFO 17_certify | [570/571] ss_Bai_pde900 fp64 bound 4.8e-23 651s 
+2026-12-28 21:13:30,212 INFO 17_certify | [571/571] ss_Bai_cdde6 fp64 bound 3.0e-33 7928s 
+2026-12-28 21:13:30,277 INFO 17_certify | certified bounds, relative to |A|_2:
+                        references  largest_bound  largest_bound_over_u  failed
+set         fmt  large                                                         
+confirm     fp64 True            2   4.828872e-23          4.349461e-07       0
+dfm         fp32 False         154   5.146593e-33          8.634551e-26       0
+                 True           98   3.962233e-33          6.647524e-26       0
+            fp64 False         153   4.770171e-33          4.296588e-17       0
+                 True           99   5.032486e-33          4.532860e-17       0
+holdout     fp32 True            8   1.625789e-18          2.727622e-11       0
+            fp64 True           18   1.625789e-18          1.464381e-02       0
+random      fp32 True            2   4.590460e-38          7.701513e-31       0
+            fp64 True           12   5.227173e-38          4.708219e-22       0
+suitesparse fp32 True           12   3.082170e-19          5.171022e-12       0
+            fp64 True           13   3.082170e-19          2.776172e-03       0
+2026-12-28 21:14:20,817 INFO 17_certify | platoon: 216 matrices certified stable, largest reference error 2.8e-17 |A|_2
+2026-12-28 21:14:20,817 INFO 17_certify | done

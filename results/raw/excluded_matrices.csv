@@ -1,0 +1,25 @@
+id,set,n,fmt,reason
+ss_Sandia_oscil_dcop_06,holdout,430,fp32,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Sandia_oscil_dcop_35,holdout,430,fp32,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Sandia_oscil_dcop_36,holdout,430,fp32,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Sandia_oscil_dcop_38,holdout,430,fp32,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Sandia_oscil_dcop_39,holdout,430,fp32,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Sandia_oscil_dcop_24,holdout,430,fp64,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Sandia_oscil_dcop_34,holdout,430,fp64,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Sandia_oscil_dcop_37,holdout,430,fp64,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Sandia_oscil_dcop_49,holdout,430,fp64,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Sandia_oscil_dcop_52,holdout,430,fp64,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Sandia_oscil_dcop_57,holdout,430,fp64,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Pajek_GD00_c,confirm,638,fp64,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_HB_young3c,confirm,841,fp64,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Fluorem_DK01R,confirm,903,fp64,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+ss_Pajek_GD01_Acap,confirm,953,fp64,reference not accepted: two precisions differ by more than 1e-20 |A|_2
+rand_n16_c1e+00_s0,random,16,all,symmetric up to rounding
+rand_n16_c1e+00_s1,random,16,all,symmetric up to rounding
+rand_n16_c1e+00_s2,random,16,all,symmetric up to rounding
+rand_n32_c1e+00_s0,random,32,all,symmetric up to rounding
+rand_n32_c1e+00_s1,random,32,all,symmetric up to rounding
+rand_n32_c1e+00_s2,random,32,all,symmetric up to rounding
+ss_FIDAP_ex1,holdout,216,all,symmetric up to rounding
+ss_MathWorks_tomography,holdout,500,all,symmetric up to rounding
+ss_FEMLAB_problem1,holdout,415,all,symmetric up to rounding

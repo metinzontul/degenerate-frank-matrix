@@ -1,0 +1,34 @@
+\begin{table}[ht]
+\centering
+\caption{Error estimators, Random. Median: median absolute $\log_{10}$ ratio of estimate to error. Under: share of matrices with an estimate more than ten times too small. Cost: extra time relative to one solve.}
+\label{tab:estimators_random}
+\footnotesize
+\begin{tabular}{lllrrrrrrrr}
+\hline
+Solver & Format & Estimator & Matrices & Failures & Caught & False alarms & Spearman & Median & Under & Cost \\
+\hline
+LAPACK GEEV & fp32 & Transpose & 24 & 2 & 0 & 0 & 0.834 & 0.21 & 0 & -- \\
+LAPACK GEEV & fp32 & Random permutation & 24 & 2 & 1 & 1 & 0.843 & 0.151 & 0 & -- \\
+LAPACK GEEV & fp32 & Componentwise perturbation & 24 & 2 & 1 & 1 & 0.79 & 0.289 & 0 & -- \\
+LAPACK GEEV & fp32 & Normwise perturbation & 24 & 2 & 2 & 5 & 0.849 & 0.251 & 0 & -- \\
+LAPACK GEEV & fp32 & First-order bound & 24 & 2 & 2 & 16 & 0.682 & 1.37 & 0 & -- \\
+LAPACK GEEV & fp32 & fp64 solution & 24 & 2 & 2 & 2 & 0.943 & 0.118 & 0 & -- \\
+LAPACK GEEV & fp64 & Transpose & 24 & 12 & 12 & 0 & 0.962 & 0.214 & 0 & -- \\
+LAPACK GEEV & fp64 & Random permutation & 24 & 12 & 12 & 0 & 0.977 & 0.0895 & 0 & -- \\
+LAPACK GEEV & fp64 & Componentwise perturbation & 24 & 12 & 12 & 0 & 0.97 & 0.224 & 0 & -- \\
+LAPACK GEEV & fp64 & Normwise perturbation & 24 & 12 & 12 & 0 & 0.98 & 0.308 & 0 & -- \\
+LAPACK GEEV & fp64 & First-order bound & 24 & 12 & 12 & 6 & 0.92 & 1.22 & 0 & -- \\
+PyTorch GPU & fp32 & Transpose & 24 & 2 & 1 & 2 & 0.889 & 0.181 & 0 & -- \\
+PyTorch GPU & fp32 & Random permutation & 24 & 2 & 0 & 1 & 0.925 & 0.136 & 0 & -- \\
+PyTorch GPU & fp32 & Componentwise perturbation & 24 & 2 & 0 & 3 & 0.809 & 0.229 & 0 & -- \\
+PyTorch GPU & fp32 & Normwise perturbation & 24 & 2 & 0 & 5 & 0.787 & 0.274 & 0 & -- \\
+PyTorch GPU & fp32 & First-order bound & 24 & 2 & 2 & 16 & 0.867 & 1.25 & 0 & -- \\
+PyTorch GPU & fp32 & fp64 solution & 24 & 2 & 2 & 3 & 0.953 & 0.0597 & 0 & -- \\
+PyTorch GPU & fp64 & Transpose & 24 & 12 & 12 & 0 & 0.964 & 0.199 & 0 & -- \\
+PyTorch GPU & fp64 & Random permutation & 24 & 12 & 12 & 0 & 0.972 & 0.194 & 0 & -- \\
+PyTorch GPU & fp64 & Componentwise perturbation & 24 & 12 & 12 & 0 & 0.946 & 0.289 & 0 & -- \\
+PyTorch GPU & fp64 & Normwise perturbation & 24 & 12 & 12 & 0 & 0.949 & 0.319 & 0 & -- \\
+PyTorch GPU & fp64 & First-order bound & 24 & 12 & 12 & 6 & 0.937 & 1.3 & 0 & -- \\
+\hline
+\end{tabular}
+\end{table}

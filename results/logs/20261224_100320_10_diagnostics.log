@@ -1,0 +1,215 @@
+2026-12-24 10:03:21,001 INFO 10_diagnostics | project=DFM config=config.json args={'quick': False, 'force': False, 'workers': 23}
+2026-12-24 10:03:21,001 INFO 10_diagnostics | config={"seed": 20261223, "dfm": {"x": [1.5, 2.0, 5.0], "n": [8, 12, 16, 20, 24, 32, 48], "f": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}, "frank_n": [8, 12, 16, 20, 24], "grcar_n": [16, 32, 64], "random": {"n": [16, 32], "cond": [1.0, 100.0, 10000.0, 1000000.0, 100000000.0], "seeds": 3}, "suitesparse": {"n_min": 20, "n_max": 200, "max_matrices": 120, "nsym_max": 0.999}, "formats": ["fp64", "fp32", "bf16", "fp16"], "emulation_n_max": 132, "reference": {"start_bits": 256, "max_bits": 2048, "tol": 1e-20}, "timing": {"n": [32, 64, 128, 256, 512, 1024], "repeats": 5, "x": 1.01, "f": 0.5}, "conjecture_samples": 5000, "fail_factor": 1000.0, "holdout": {"n_min": 201, "n_max": 500, "max_matrices": 120, "nsym_max": 0.999}, "estimators": {"alarm_factor": 1000.0, "repeats": 3, "cost_n_min": 100, "bootstrap": 2000}}
+2026-12-24 10:03:29,451 INFO 10_diagnostics | summary:
+            set      solver   fmt variant  matrices  problems  median_err_ratio  share_A_worse  rho_min  rho_q05  rho_median     rho_max
+0           dfm  scipy_geev  fp32       T       250         1             1.172          0.356    0.000    0.154       1.055      33.301
+1           dfm  scipy_geev  fp32    perm       250         1             1.470          0.280    0.000    0.093       1.132      54.065
+2           dfm  scipy_geev  fp32   pcomp       250         1             0.986          0.504    0.000    0.000       0.725       9.819
+3           dfm  scipy_geev  fp64       T       248         1             1.777          0.286    0.000    0.172       1.570    3030.258
+4           dfm  scipy_geev  fp64    perm       248         1             4.110          0.210    0.000    0.286       1.912  169240.404
+5           dfm  scipy_geev  fp64   pcomp       248         1             1.000          0.464    0.000    0.000       0.659      10.407
+6           dfm  torch_cuda  fp32       T       250         1             1.156          0.408    0.000    0.282       1.109      33.761
+7           dfm  torch_cuda  fp32    perm       250         1             1.592          0.212    0.000    0.166       1.278      47.225
+8           dfm  torch_cuda  fp32   pcomp       250         1             1.000          0.480    0.000    0.050       0.862       6.450
+9           dfm  torch_cuda  fp64       T       251         1             1.647          0.283    0.000    0.167       1.608    9980.620
+10          dfm  torch_cuda  fp64    perm       251         1             3.324          0.227    0.000    0.198       1.868   51947.570
+11          dfm  torch_cuda  fp64   pcomp       251         1             1.000          0.482    0.000    0.015       0.824      31.049
+12      holdout  scipy_geev  fp32       T        97        37             1.003          0.485    0.000    0.141       0.874       2.918
+13      holdout  scipy_geev  fp32    perm        97        37             1.006          0.474    0.000    0.213       0.802       3.259
+14      holdout  scipy_geev  fp32   pcomp        97        37             1.014          0.474    0.000    0.111       0.778       2.860
+15      holdout  scipy_geev  fp64       T        95        36             0.267          0.811    0.120    0.500       0.989       2.889
+16      holdout  scipy_geev  fp64    perm        95        36             0.433          0.768    0.001    0.494       1.000       2.781
+17      holdout  scipy_geev  fp64   pcomp        95        36             1.011          0.495    0.054    0.165       0.869      26.564
+18      holdout  torch_cuda  fp32       T        96        36             0.943          0.552    0.034    0.093       0.857       3.627
+19      holdout  torch_cuda  fp32    perm        96        36             0.792          0.615    0.056    0.182       0.841       2.797
+20      holdout  torch_cuda  fp32   pcomp        96        36             0.862          0.635    0.000    0.179       0.887       3.109
+21      holdout  torch_cuda  fp64       T        96        37             0.241          0.750    0.079    0.284       0.999       6.849
+22      holdout  torch_cuda  fp64    perm        96        37             0.273          0.750    0.292    0.527       1.000       2.312
+23      holdout  torch_cuda  fp64   pcomp        96        37             0.984          0.521    0.037    0.089       0.950       4.887
+24       random  scipy_geev  fp32       T        24         1             0.978          0.500    0.120    0.429       1.132       3.442
+25       random  scipy_geev  fp32    perm        24         1             1.190          0.417    0.430    0.459       0.861       3.562
+26       random  scipy_geev  fp32   pcomp        24         1             1.498          0.208    0.135    0.182       1.005       2.554
+27       random  scipy_geev  fp64       T        24         1             1.109          0.458    0.000    0.286       1.157       2.263
+28       random  scipy_geev  fp64    perm        24         1             0.733          0.625    0.199    0.284       0.802       4.487
+29       random  scipy_geev  fp64   pcomp        24         1             1.159          0.333    0.048    0.217       1.116       4.335
+30       random  torch_cuda  fp32       T        24         1             1.086          0.458    0.552    0.566       0.996       3.039
+31       random  torch_cuda  fp32    perm        24         1             1.003          0.500    0.410    0.486       0.815       1.970
+32       random  torch_cuda  fp32   pcomp        24         1             1.389          0.292    0.059    0.284       0.897       2.909
+33       random  torch_cuda  fp64       T        24         1             1.327          0.333    0.240    0.348       1.234       4.068
+34       random  torch_cuda  fp64    perm        24         1             1.200          0.375    0.114    0.293       1.119       5.892
+35       random  torch_cuda  fp64   pcomp        24         1             1.537          0.125    0.129    0.155       1.006       3.260
+36  suitesparse  scipy_geev  fp32       T        46        39             0.961          0.500    0.000    0.078       0.931       3.500
+37  suitesparse  scipy_geev  fp32    perm        46        39             1.073          0.413    0.000    0.066       0.910       3.000
+38  suitesparse  scipy_geev  fp32   pcomp        46        39             1.113          0.348    0.000    0.242       0.945       2.107
+39  suitesparse  scipy_geev  fp64       T        48        39             0.972          0.521    0.068    0.442       1.031       3.963
+40  suitesparse  scipy_geev  fp64    perm        48        39             1.079          0.417    0.108    0.301       0.991       6.122
+41  suitesparse  scipy_geev  fp64   pcomp        48        39             1.195          0.438    0.027    0.141       0.836       3.301
+42  suitesparse  torch_cuda  fp32       T        44        38             1.007          0.500    0.061    0.209       0.913       2.608
+43  suitesparse  torch_cuda  fp32    perm        44        38             1.000          0.455    0.000    0.000       0.894       2.476
+44  suitesparse  torch_cuda  fp32   pcomp        44        38             0.971          0.545    0.000    0.038       0.993       3.624
+45  suitesparse  torch_cuda  fp64       T        45        38             0.945          0.556    0.000    0.194       1.000       3.322
+46  suitesparse  torch_cuda  fp64    perm        45        38             1.252          0.333    0.140    0.220       0.979      14.212
+47  suitesparse  torch_cuda  fp64   pcomp        45        38             1.055          0.422    0.026    0.059       0.873       3.537
+2026-12-24 10:03:29,456 INFO 10_diagnostics | error of A relative to the error of each variant, by problem (fp64):
+                                               T          perm   pcomp  trailing_weight
+problem                  solver                                                        
+Bai/bfwa                 scipy_geev         6.25  6.810000e+00    1.60             0.54
+                         torch_cuda         6.88  9.070000e+00    1.93             0.54
+Bai/bwm                  scipy_geev         0.79  8.800000e-01    0.70             0.33
+                         torch_cuda         0.61  7.600000e-01    1.02             0.33
+Bai/ck                   scipy_geev         1.53  1.810000e+00    1.02             0.44
+                         torch_cuda         0.97  9.100000e-01    1.17             0.44
+Bai/lop                  scipy_geev         4.07  1.080000e+00    1.71             0.48
+                         torch_cuda        26.75  1.550000e+00    1.95             0.48
+Bai/mhda                 scipy_geev         0.32  6.000000e-01    0.19             0.18
+                         torch_cuda         0.87  3.850000e+00    1.84             0.18
+Bai/odepa                scipy_geev         0.42  3.300000e-01    1.05             0.50
+                         torch_cuda         0.88  8.500000e-01    0.34             0.50
+Bai/olm                  scipy_geev         0.95  5.500000e-01    0.57             0.50
+                         torch_cuda         1.39  1.080000e+00    1.30             0.50
+Bai/pde                  scipy_geev         0.66  2.310000e+00    0.73             0.54
+                         torch_cuda         0.17  7.400000e-01    0.85             0.54
+Bai/rbsa                 scipy_geev         0.86  7.200000e-01    1.00             0.17
+                         torch_cuda         1.13  9.600000e-01    0.89             0.17
+Bai/rbsb                 scipy_geev         0.89  1.420000e+00    1.69             0.17
+                         torch_cuda         0.80  1.350000e+00    1.34             0.17
+Bai/rdb                  scipy_geev         1.03  9.400000e-01    1.05             0.49
+                         torch_cuda         1.57  8.900000e-01    1.21             0.49
+Bai/rw                   scipy_geev        33.07  1.460000e+00    1.64             0.48
+                         torch_cuda        36.86  6.400000e-01    0.75             0.48
+Bai/tols                 scipy_geev         1.08  1.270000e+00    1.62             0.00
+                         torch_cuda         1.70  1.530000e+00    1.36             0.00
+Bai/tub                  scipy_geev         0.44  2.500000e-01    0.77             0.49
+                         torch_cuda         0.61  5.100000e-01    1.23             0.49
+CPM/cz                   scipy_geev         0.43  6.500000e-01    0.74             0.49
+                         torch_cuda         1.00  1.020000e+00    0.60             0.49
+DRIVCAV/cavity           scipy_geev         1.10  8.400000e-01    1.21             0.47
+                         torch_cuda         1.06  1.340000e+00    1.01             0.47
+FEMLAB/poisson2D         scipy_geev         0.86  7.000000e-01    0.81             0.35
+                         torch_cuda         0.76  6.800000e-01    0.78             0.35
+Grund/d_dyn              scipy_geev         0.64  1.140000e+00    1.11             0.00
+                         torch_cuda         0.98  1.170000e+00    0.40             0.00
+Grund/d_ss               scipy_geev         0.84  2.000000e-01    0.46             0.01
+                         torch_cuda         1.75  5.800000e-01    0.44             0.01
+HB/arc                   scipy_geev         0.06  2.600000e-01    3.15             0.00
+                         torch_cuda         0.19  4.000000e-02    2.83             0.00
+HB/curtis                scipy_geev         0.43  7.900000e-01    0.84             0.42
+                         torch_cuda         0.66  1.100000e+00    0.95             0.42
+HB/fs_183                scipy_geev         1.16  4.400000e-01    1.20             0.99
+                         torch_cuda         0.40  5.400000e-01    0.67             0.99
+HB/gent                  scipy_geev         1.54  1.020000e+00    1.29             0.25
+                         torch_cuda         0.74  8.000000e-01    0.68             0.25
+HB/gre                   scipy_geev         1.07  1.170000e+00    1.24             0.46
+                         torch_cuda         0.68  1.030000e+00    1.19             0.46
+HB/hor                   scipy_geev       363.25  5.230000e+00    3.85             0.77
+                         torch_cuda       384.30  7.069000e+01    4.97             0.77
+HB/ibm                   scipy_geev         0.74  4.700000e-01    0.59             0.28
+                         torch_cuda         1.01  4.800000e-01    1.19             0.28
+HB/impcol_a              scipy_geev         1.14  3.300000e-01    1.12             0.45
+                         torch_cuda         0.53  2.600000e-01    0.91             0.45
+HB/impcol_b              scipy_geev         0.65  9.200000e-01    0.83             0.43
+                         torch_cuda         1.16  9.000000e-01    0.86             0.43
+HB/impcol_c              scipy_geev         1.94  1.790000e+00    1.92             0.45
+                         torch_cuda         1.14  1.000000e+00    1.07             0.45
+HB/impcol_d              scipy_geev         0.71  5.600000e-01    0.79             0.51
+                         torch_cuda         1.09  1.060000e+00    0.93             0.51
+HB/impcol_e              scipy_geev      9244.64  1.412000e+01    0.52             0.89
+                         torch_cuda     15786.19  1.064000e+01    1.82             0.89
+HB/lns                   scipy_geev         0.86  8.000000e-02    0.95             0.18
+                         torch_cuda         1.13  1.280000e+00    1.77             0.18
+HB/lnsp                  scipy_geev         0.90  1.100000e-01    0.81             0.35
+                         torch_cuda         0.63  5.000000e-02    1.62             0.35
+HB/mbeacxc               scipy_geev         1.20  1.620000e+00    1.06             0.38
+                         torch_cuda         0.54  6.600000e-01    1.25             0.38
+HB/mbeaflw               scipy_geev         1.08  2.800000e-01    1.11             0.45
+                         torch_cuda         2.33  3.120000e+00    2.78             0.45
+HB/mbeause               scipy_geev         2.73  1.410000e+00    1.18             0.44
+                         torch_cuda         0.78  1.410000e+00    0.63             0.44
+HB/mcca                  scipy_geev         0.34  2.000000e-01    1.56             1.00
+                         torch_cuda         3.15  2.700000e-01    1.51             1.00
+HB/nnc                   scipy_geev         1.20  1.670000e+00    0.93             0.47
+                         torch_cuda         0.42  4.900000e-01    0.35             0.47
+HB/plskz                 scipy_geev         1.50  1.430000e+00    0.86             0.04
+                         torch_cuda         1.19  1.210000e+00    1.36             0.04
+HB/pores                 scipy_geev         2.00  1.090000e+00    1.33             0.12
+                         torch_cuda         1.75  3.000000e-01    0.87             0.12
+HB/saylr                 scipy_geev         1.61  1.110000e+00    0.94             0.42
+                         torch_cuda         0.91  1.240000e+00    1.40             0.42
+HB/steam                 scipy_geev         1.42  1.230000e+00    1.11             0.63
+                         torch_cuda         2.72  1.390000e+00    0.85             0.63
+HB/str                   scipy_geev         1.02  1.070000e+00    0.84             0.26
+                         torch_cuda         0.75  7.100000e-01    0.76             0.26
+HB/west                  scipy_geev         1.92  8.600000e-01    0.64             0.43
+                         torch_cuda         0.96  4.800000e-01    1.03             0.43
+HB/will                  scipy_geev         1.55  2.260000e+00    0.77             0.33
+                         torch_cuda         1.11  8.100000e-01    0.80             0.33
+Hamrle/Hamrle            scipy_geev         0.64  1.040000e+00    0.57             0.03
+                         torch_cuda         0.28  7.100000e-01    0.47             0.03
+JGD_CAG/CAG_mat          scipy_geev         1.29  8.800000e-01    1.04             0.33
+                         torch_cuda         1.01  7.100000e-01    0.99             0.33
+JGD_Homology/n3c6-b      scipy_geev  18204540.08  2.500000e+00    0.57             0.00
+                         torch_cuda         1.58  2.230000e+00    1.27             0.00
+JGD_Margulies/cat_ears_2 scipy_geev         0.98  9.000000e-01    1.28             0.32
+                         torch_cuda         1.19  1.100000e+00    0.88             0.32
+JGD_SPG/08blocks         scipy_geev         5.45  2.500000e-01    0.46             0.50
+                         torch_cuda         4.05  1.400000e-01    0.65             0.50
+MathWorks/Harvard        scipy_geev         0.53  6.300000e-01    0.69             0.26
+                         torch_cuda         1.21  1.610000e+00    0.96             0.26
+MathWorks/pivtol         scipy_geev         0.27  8.000000e-01    0.98             0.38
+                         torch_cuda         1.05  6.900000e-01    0.37             0.38
+Morandini/robot          scipy_geev         2.29  8.100000e-01    0.61             0.03
+                         torch_cuda         1.58  1.070000e+00    0.43             0.03
+Morandini/rotor          scipy_geev         1.32  3.100000e-01    0.76             0.06
+                         torch_cuda         0.25  8.000000e-02    0.60             0.06
+Muite/Chebyshev          scipy_geev         0.26  5.469000e+01    2.23             0.00
+                         torch_cuda         0.34  9.060000e+00    0.46             0.00
+Newman/celegansneural    scipy_geev         2.99  1.030000e+00    1.04             0.20
+                         torch_cuda         1.71  1.870000e+00    1.10             0.20
+Pajek/GD00_a             scipy_geev         1.00  1.000000e+00    0.00             0.29
+                         torch_cuda         1.00  1.000000e+00    0.00             0.29
+Pajek/GD01_a             scipy_geev        20.59  9.174564e+11    0.14             0.20
+                         torch_cuda         2.98  7.400000e-01    0.79             0.20
+Pajek/GD01_c             scipy_geev          NaN           NaN     NaN             0.29
+                         torch_cuda          NaN           NaN     NaN             0.29
+Pajek/GD02_a             scipy_geev         1.45  2.370000e+00    1.74             0.32
+                         torch_cuda         0.60  5.800000e-01    0.84             0.32
+Pajek/GD02_b             scipy_geev        11.51  2.790000e+00    0.71             0.41
+                         torch_cuda        14.06  7.500000e-01    1.10             0.41
+Pajek/GD95_a             scipy_geev         1.15  9.800000e-01    0.94             0.39
+                         torch_cuda         1.85  1.140000e+00    1.20             0.39
+Pajek/GD95_b             scipy_geev         1.00  1.000000e+00    0.81             0.29
+                         torch_cuda         1.00  1.000000e+00    0.43             0.29
+Pajek/GD95_c             scipy_geev         0.36  6.300000e-01    0.51             0.39
+                         torch_cuda         0.86  7.900000e-01    1.08             0.39
+Pajek/GD96_b             scipy_geev         1.00  1.000000e+00    1.00             0.00
+                         torch_cuda         1.00  1.000000e+00    1.00             0.00
+Pajek/GD96_d             scipy_geev         1.19  9.700000e-01    0.62             0.23
+                         torch_cuda         1.63  2.373300e+02  201.29             0.23
+Pajek/GD97_c             scipy_geev          NaN           NaN     NaN             0.02
+                         torch_cuda          NaN           NaN     NaN             0.02
+Pajek/GD98_a             scipy_geev         0.43  4.300000e-01    0.60             0.10
+                         torch_cuda         2.33  2.330000e+00    3.50             0.10
+Pajek/GD98_b             scipy_geev         0.97  1.680000e+00    1.02             0.00
+                         torch_cuda         1.18  1.090000e+00    0.89             0.00
+Pajek/GD99_c             scipy_geev         1.03  1.450000e+00    1.58             0.38
+                         torch_cuda         0.40  4.800000e-01    0.86             0.38
+Pajek/GlossGT            scipy_geev  19936681.50  7.300000e-01    0.23             0.25
+                         torch_cuda         0.00  1.000000e+00    1.00             0.25
+Pajek/Ragusa             scipy_geev         1.33  2.480000e+00    1.24             0.18
+                         torch_cuda         1.17  1.710000e+00    1.75             0.18
+Pajek/SmallW             scipy_geev         1.00  1.000000e+00    1.00             0.55
+                         torch_cuda         1.00  1.000000e+00    1.00             0.55
+Pajek/football           scipy_geev         1.00  1.000000e+00    1.00             0.16
+                         torch_cuda         1.00  1.000000e+00    1.00             0.16
+Rajat/rajat              scipy_geev         0.94  9.300000e-01    0.61             0.48
+                         torch_cuda         1.00  3.900000e-01    0.58             0.48
+Rommes/ww_36_pmec        scipy_geev         0.65  4.400000e-01    1.09             0.56
+                         torch_cuda         1.56  5.800000e-01    2.10             0.56
+Sandia/oscil_dcop        scipy_geev         9.59  1.037000e+01    0.95             0.20
+                         torch_cuda         9.78  1.143000e+01    1.02             0.20
+Sandia/oscil_trans       scipy_geev         0.54  9.000000e-01    1.44             0.18
+                         torch_cuda         0.77  1.240000e+00    2.34             0.18
+TOKAMAK/utm              scipy_geev         0.86  1.130000e+00    1.29             0.50
+                         torch_cuda         0.44  4.600000e-01    0.74             0.50
+vanHeukelum/cage         scipy_geev         1.03  9.400000e-01    1.16             0.46
+                         torch_cuda         0.67  7.300000e-01    0.81             0.46

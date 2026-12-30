@@ -1,0 +1,27 @@
+\begin{table}[ht]
+\centering
+\caption{Largest relative eigenvalue error for $F_{20}(2,\lambda)$, $\lambda=r(x-1)/(n-1)$; n.c.: no convergence.}
+\label{tab:dfm_error}
+\footnotesize
+\begin{tabular}{llllllll}
+\hline
+Solver & Format & $r=0$ & $r=0.3$ & $r=0.5$ & $r=0.7$ & $r=0.9$ & $r=0.95$ \\
+\hline
+CuPy GPU & fp64 & $3.1\times10^{-14}$ & $1.9\times10^{-13}$ & $3.6\times10^{-12}$ & $6.2\times10^{-11}$ & $5.7\times10^{-8}$ & $3.1\times10^{-6}$ \\
+CuPy GPU & fp32 & $6.1\times10^{-6}$ & $8.3\times10^{-5}$ & $1.5\times10^{-3}$ & 0.0408 & 2.78 & 3.98 \\
+Emulated QR & fp32 & $4.8\times10^{-6}$ & $2.2\times10^{-5}$ & $4.8\times10^{-4}$ & 0.0163 & 2.38 & 15.4 \\
+Emulated QR & bf16 & 0.191 & 2.03 & 7.27 & 15 & 229 & 48.4 \\
+Emulated QR & fp16 & 24.5 & 1.7 & n.c. & n.c. & 14.1 & 257 \\
+JAX GPU & fp64 & $3.1\times10^{-14}$ & $1.9\times10^{-13}$ & $3.6\times10^{-12}$ & $6.2\times10^{-11}$ & $5.7\times10^{-8}$ & $3.1\times10^{-6}$ \\
+JAX GPU & fp32 & $6.1\times10^{-6}$ & $8.3\times10^{-5}$ & $1.5\times10^{-3}$ & 0.0408 & 2.78 & 3.98 \\
+LAPACK GEES & fp64 & $1.0\times10^{-14}$ & $5.6\times10^{-14}$ & $1.3\times10^{-12}$ & $6.4\times10^{-11}$ & $1.2\times10^{-7}$ & $4.4\times10^{-6}$ \\
+LAPACK GEES & fp32 & $8.7\times10^{-6}$ & $9.1\times10^{-5}$ & $8.0\times10^{-4}$ & 0.0145 & 3.98 & 7.89 \\
+LAPACK GEEV & fp64 & $4.5\times10^{-15}$ & $1.5\times10^{-13}$ & $2.1\times10^{-12}$ & $3.4\times10^{-11}$ & $9.1\times10^{-8}$ & $1.8\times10^{-6}$ \\
+LAPACK GEEV & fp32 & $3.3\times10^{-6}$ & $8.6\times10^{-5}$ & $1.5\times10^{-3}$ & 0.0356 & 1.75 & 3.22 \\
+PyTorch CPU & fp64 & $8.6\times10^{-15}$ & $6.3\times10^{-14}$ & $2.7\times10^{-12}$ & $6.1\times10^{-11}$ & $5.8\times10^{-8}$ & $1.7\times10^{-6}$ \\
+PyTorch CPU & fp32 & $5.6\times10^{-6}$ & $2.5\times10^{-5}$ & $9.2\times10^{-4}$ & 0.0409 & 2.31 & 2.6 \\
+PyTorch GPU & fp64 & $3.1\times10^{-14}$ & $1.9\times10^{-13}$ & $3.6\times10^{-12}$ & $6.2\times10^{-11}$ & $5.7\times10^{-8}$ & $3.1\times10^{-6}$ \\
+PyTorch GPU & fp32 & $6.1\times10^{-6}$ & $8.3\times10^{-5}$ & $1.5\times10^{-3}$ & 0.0408 & 2.78 & 3.98 \\
+\hline
+\end{tabular}
+\end{table}
