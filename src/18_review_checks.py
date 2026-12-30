@@ -35,6 +35,7 @@ def main():
 
     sg = S13.signs(df)
     C.write_csv(sg, paths.processed / "final_signs.csv")
+    S13.sign_table(sg, paths, log)
     log.info("sign decisions:\n%s", sg.groupby(["set", "fmt", "estimator"])[
         ["matrices", "wrong", "wrong_not_flagged", "correct_flagged"]].sum().to_string())
 

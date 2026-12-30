@@ -175,6 +175,19 @@ def signs(df):
     return pd.DataFrame(rows)
 
 
+def sign_table(sg, paths, log):
+    """Table final_signs; also called by step 18."""
+    emit = importlib.import_module("05_make_tables").emit
+    g = sg.groupby(["set", "fmt", "estimator"], as_index=False)[
+        ["matrices", "wrong", "wrong_not_flagged", "correct_flagged"]].sum()
+    g["set"], g["estimator"] = g.set.map(SETS), g.estimator.map(EST)
+    emit(g.rename(columns={"set": "Set", "fmt": "Format", "estimator": "Estimator", "matrices": "Decisions",
+                           "wrong": "Wrong", "wrong_not_flagged": "Wrong, not flagged",
+                           "correct_flagged": "Correct, flagged"}), "final_signs",
+         r"Sign of the spectral abscissa of $A$ and $-A$, all solvers together. A decision is flagged if the "
+         r"computed abscissa is not larger than the estimated error.", paths, log)
+
+
 def main():
     args, cfg, paths, log = C.start("13_final_report")
     emit = importlib.import_module("05_make_tables").emit
@@ -215,14 +228,7 @@ def main():
              f"final_{key}", rf"Error estimators on the {lab}. Factor: median factor between estimate and error. "
              r"Max under: largest factor by which the error is underestimated. Cost: extra time in units of one solve.",
              paths, log)
-    g = sg.groupby(["set", "fmt", "estimator"], as_index=False)[
-        ["matrices", "wrong", "wrong_not_flagged", "correct_flagged"]].sum()
-    g["set"], g["estimator"] = g.set.map(SETS), g.estimator.map(EST)
-    emit(g.rename(columns={"set": "Set", "fmt": "Format", "estimator": "Estimator", "matrices": "Decisions",
-                           "wrong": "Wrong", "wrong_not_flagged": "Wrong, not flagged",
-                           "correct_flagged": "Correct, flagged"}), "final_signs",
-         r"Sign of the spectral abscissa of $A$ and $-A$, all solvers together. A decision is flagged if the "
-         r"computed abscissa is not larger than the estimated error.", paths, log)
+    sign_table(sg, paths, log)
 
     if len(mt):
         T = c["taus"]

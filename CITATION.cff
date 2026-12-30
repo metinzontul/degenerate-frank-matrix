@@ -5,6 +5,7 @@ title: "Degenerate Frank Matrices and Eigenvalue Error Diagnostics: Code and Res
 version: "1.0.0"
 date-released: "2026-12-30"
 license: MIT
+repository-code: "https://github.com/metinzontul/degenerate-frank-matrix"
 authors:
   - family-names: "Gökbaş"
     given-names: "Hasan"

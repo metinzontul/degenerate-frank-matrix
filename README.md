@@ -11,6 +11,8 @@ The experiments concern
 2. error estimation for computed eigenvalues by one extra solve of an equivalent problem
    (the transpose, or a random symmetric permutation), compared with other estimators.
 
+Raw data (test matrices, reference eigenvalues, computed spectra): https://doi.org/10.5281/zenodo.25790269
+
 The test set contains DFMs, classical and random matrices, and all real nonsymmetric matrices of
 the SuiteSparse Matrix Collection that satisfy the size and symmetry criteria in `src/config.json`.
 
@@ -144,8 +146,8 @@ evaluated. They must not be changed afterwards.
 Reference eigenvalues (`dataset/`) and the raw spectra (`results/raw/eigenvalues`, `estimators`, `final`,
 `sturm_eigenvalues`) are excluded from Git because of their size. The report scripts 04, 09, 10, 13 and 16
 read them; without them, rerun the computing steps. Processed results, tables and figures are included.
-`python pack_data.py` collects these files in `DFM_data.zip` for a data repository; extracting that archive in
-the project folder restores them.
+They are available on Zenodo: https://doi.org/10.5281/zenodo.25790269. Extracting `DFM_data.zip` in the project
+folder restores them. `python pack_data.py` creates this archive.
 
 ## License and citation
 
